@@ -1,0 +1,998 @@
+{
+  "status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "theorem_targets": [
+    "Chapter02.psc_entry_exists_of_minimum",
+    "Chapter05.PSQC.r_onV",
+    "Chapter05.PSQC.t_onV",
+    "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists",
+    "Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent",
+    "Chapter05.PSQC.Mixed.Exec.palomar_source_initialized_return",
+    "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_finite_return",
+    "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_integer_bound",
+    "Chapter05.PSQC.Mixed.Exec.palomar_initialization_exists",
+    "Chapter05.PSQC.Mixed.Exec.palomar_reachable_total_chain_bound",
+    "Chapter05.PSQC.Mixed.Exec.palomar_stored_zero_exact",
+    "Chapter05.Quadratic.curvature._proof_2",
+    "Chapter05.Quadratic.curvature._proof_3",
+    "Chapter02.PSCData.fiberRows._proof_1",
+    "Chapter02.PSCData.fiberRows._proof_2",
+    "Chapter02.PSCAnchor.normalW._proof_1",
+    "Chapter02.PSCAnchor.normalW._proof_2",
+    "Chapter05.PSQC.Mixed.pointW._proof_1",
+    "Chapter05.PSQC.Mixed.couplingLinear._proof_1",
+    "Chapter05.Quadratic.curvature._proof_1"
+  ],
+  "main_interface_count": 6,
+  "proof_support_comparison_targets": [
+    "Chapter02.psc_entry_exists_of_minimum",
+    "Chapter05.PSQC.r_onV",
+    "Chapter05.PSQC.t_onV",
+    "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists",
+    "Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent",
+    "Chapter05.Quadratic.curvature._proof_2",
+    "Chapter05.Quadratic.curvature._proof_3",
+    "Chapter02.PSCData.fiberRows._proof_1",
+    "Chapter02.PSCData.fiberRows._proof_2",
+    "Chapter02.PSCAnchor.normalW._proof_1",
+    "Chapter02.PSCAnchor.normalW._proof_2",
+    "Chapter05.PSQC.Mixed.pointW._proof_1",
+    "Chapter05.PSQC.Mixed.couplingLinear._proof_1",
+    "Chapter05.Quadratic.curvature._proof_1"
+  ],
+  "source_modules_copied_exact": 47,
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "independent_review": {
+    "verdict": "ACCEPT_MATHEMATICAL_SCOPE_WITH_MANDATORY_DOCUMENTARY_CORRECTIONS",
+    "record": "PROJECT-S290 review/ch05-fresh/MIXED-RETURN-MATHEMATICAL-REVIEW.md",
+    "report_sha256": "c802e77d48128e2e24a56e90943e38cba2b3c18ec17857f1ebae6e68e0c7d84f",
+    "findings_sha256": "761d9da349a2542001b4f0fc47d4a6c6722cc7f3dffc9f430dfd8775d36e52bf",
+    "scope": "Bounded independent source-to-package translation and receipt review",
+    "mathematical_or_mechanical_mandatory_findings": [],
+    "documentary_delta_closure": "Recorded separately by coordinator after independent inspection of this exact documentary successor.",
+    "reviewer_reran_proof_checks": false,
+    "human_peer_review_claimed": false,
+    "requested_model": "Astra",
+    "requested_effort": "high",
+    "observed_runtime_model": null,
+    "observed_runtime_effort": null,
+    "initial_mandatory_documentary_findings": [
+      {
+        "id": "MIXED-RETURN-DOC01",
+        "status": "OPEN_MANDATORY_DOCUMENTARY",
+        "severity": "initialization branch scope",
+        "locations": [
+          "README.md:3",
+          "SOURCE-MAPPING.md:5",
+          "VERIFICATION.json:scope",
+          "formalization.yaml:project.description",
+          "formalization.yaml:status.scope"
+        ],
+        "finding": "The summary says initialization yields infeasibility or a stored original epsilon-optimum. Actual solve/AnswerCorrect has a separate Answer.initial branch returning an integral relaxation minimizer directly; it is not required to have stored mixed-event provenance.",
+        "required_response": "Describe all three branches explicitly: empty relaxation implies original infeasibility; integral relaxation minimum returns a direct exact original minimum; fractional initialization runs the mixed loop and yields certified infeasibility or a stored feasible epsilon-optimum with decorated-event provenance, exact at epsilon0. Qualify decision bounds as loop main decisions and do not attach stored-event provenance to the direct integral branch. Preserve full theorem/source inputs.",
+        "mathematical_input_change_needed": false
+      },
+      {
+        "id": "MIXED-RETURN-DOC02",
+        "status": "OPEN_MANDATORY_DOCUMENTARY",
+        "severity": "current verification stage and cumulative repair accounting",
+        "locations": [
+          "VERIFICATION.json:status",
+          "VERIFICATION.json:cycle02_full_gates_used",
+          "VERIFICATION.json:repair_cap_scope",
+          "VERIFICATION.json:ordinary_repair_cap",
+          "VERIFICATION.json:completed_closed_source_proof_fidelity.current_actual_census",
+          "formalization.yaml:status.package_verification",
+          "formalization.yaml:review",
+          "README.md:11",
+          "RELEASE-STATUS.md"
+        ],
+        "finding": "Current stage still says full gate pending and cycle2 full gates0 despite the bound actual PASS. Preparation-scoped caps and ordinary2 alongside current source-context total5 need disambiguation. The inherited current_actual_census90/six-mismatch text is historical diagnostic context, not the current135-expression clone/full-PASS status.",
+        "required_response": "Bind actual return receipt and unchanged proof/compiler inputs; label prior pending/zero/mismatch/preparation fields historical. Record cumulative repair cycle2of5 with earlier ordinary named-binder repair1 retained, current cycle2 one clone diagnostic plus one full PASS; preserve all failed attempts and no category reset. Keep pre-full exact control narrowing and explicitly unrun hosted workflow wording. Close review only after exact documentary response review; retain this initial open record unchanged.",
+        "mathematical_input_change_needed": false
+      },
+      {
+        "id": "MIXED-RETURN-DOC03",
+        "status": "OPEN_MANDATORY_DOCUMENTARY",
+        "severity": "source background credit/version limit",
+        "locations": [
+          "SOURCE-MAPPING.md:3",
+          "formalization.yaml:sources"
+        ],
+        "finding": "PSC source background Quesada/Grossmann1992 and Su/Tang/Grossmann2015 remains unnamed in the packet source bibliography although original qcoa.tex138/795 cites it.",
+        "required_response": "Add bounded bibliographic background entries: Quesada,Ignacio/Grossmann,IgnacioE1992 C&CE16(10\u201311)937\u2013947 DOI10.1016/0098-1354(92)80028-8; Su,Lijie/Tang,Lixin/Grossmann,IgnacioE2015 C&CE75 40\u201348 DOI10.1016/j.compchemeng.2015.01.015. Distinguish held1991 report/listed2014 manuscript from journal versions. No whole-primary-theorem translation, new journal-byte authentication, implementation authorship or coauthor endorsement claim.",
+        "mathematical_input_change_needed": false
+      }
+    ]
+  },
+  "hosted_preflight": "not run",
+  "service_submission": false,
+  "registration": false,
+  "challenge_lines": 995,
+  "challenge_bytes": 55773,
+  "advisory_size_warning": true,
+  "resources": "All actual Lean/Lake/Comparator/kernel calls require the root controlled runner:12GiB/no swap/2CPU, immutable read-only shared dependency cache",
+  "scope": "The actual mixed-history recursion has its own master/state/reachability and accepts every exact selector and valid finite pool. Initialization has three branches: an empty relaxation certifies original infeasibility; an admitted integral relaxation minimizer returns a direct exact original minimum without stored-event provenance or loop decisions; fractional initialization runs the mixed loop, yielding certified infeasibility or a stored original-feasible epsilon-optimum with retained decorated-event provenance, exact at epsilon zero. The bound activeY.card+1<=integers.card+1 concerns main loop decisions in the loop branch, not all pooled fixed solves or initialization.",
+  "limits": "Every Context, seed/fiber/restoration/scale/CQ/history/selector/attainment condition is retained. Feasible events contribute selected PSC objective rows; restoration contributes OA constraints only; the seed persists. Main-decision bounds do not bound all pooled fixed solves. No old all-OA execution theorem is silently applied to a different master, and source six-method suite, initial-PSC variants, numerical tolerances, vertex/grid recipes and historical experiments remain outside scope.",
+  "telemetry": {
+    "native_helper_tokens": null,
+    "estimated_cost_usd": null,
+    "actual_billed_usd": null,
+    "helper_model_inclusion_overlap": "unknown; coordinator alone reconciles; no helper totals inferred"
+  },
+  "substantive_repair_cycles": 2,
+  "source_first_independent_review": "ACCEPT_MATHEMATICAL_SCOPE_WITH_MANDATORY_DOCUMENTARY_CORRECTIONS; exact bounded package-review binding below. Earlier retained science remains separate evidence, not a substitute for this review.",
+  "hosted_Verso_rendering": "unperformed; static explicit headers and compiler ranges cannot certify it",
+  "source_generated_numeral_fidelity": {
+    "scope": "Exact source-generated numeral-proof identity sharing; full computational body comparison preserved",
+    "source": ".usage/exports/project-s284/packages/quadratic-safe-scale/Challenge.lean",
+    "source_file_sha256": "9983760d7ec1ac0ad78e765cc4ff8e331c1fc7e829335d145a077a42f8933a29",
+    "completed_proof": "theorem safeScale._proof_1 : Nat.AtLeastTwo (1 + 1) :=\n  @Nat.instAtLeastTwoHAddOfNat 1 (@Nat.instNeZeroSucc 0)",
+    "completed_proof_sha256": "9cf934e026aa567403972e13850e47f29269702ed22f79ec84ff29681e871ab8",
+    "explicit_source_definition_sha256": "e545ce79c7a35f9c56a7f699f31c1a5c3240669d389ea7440aed33f0e75db009",
+    "original_canonical_source_surface_sha256": "e7435182f41ce88def39859d37439ae17de27b8be97d6a03aa1ee46af6d046ef",
+    "source_expression_difference": "Only the numeral2elaboration is made explicit with the same source Nat.AtLeastTwo witness; mathematical formula, domain, clipped infimum/empty branch and all full theorem types unchanged.",
+    "actual_current_source_facts": "ch05-notes/PSC-SAFESCALE-ACTUAL-FACTS.json",
+    "facts_sha256": "ac75b1be04d076775060225865cc590bfc4c14c7f8f384943714e5d9808c423d",
+    "not_a_comparator_selected_proof_body_exemption": true,
+    "genuine_recursive_computational_and_witness_body_comparison_required": true,
+    "extra_axiom_audit": "Chapter05.Quadratic.safeScale._proof_1",
+    "new_research_credit": false
+  },
+  "pre_first_gate_source_representation": "Reuse actual current canonical-safeScale diagnosis and checked S284 completed representation; no failed proof or repair round claimed for this previously unchecked packet.",
+  "completed_closed_source_proof_fidelity": {
+    "scope": "Complete ordinary source types/lambda bodies of fiberRows,normalW,normalV,pointW,couplingLinear and curvature, with exact source proof arguments and literal source instance syntax",
+    "source_receipts": [
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag1/result.json",
+        "sha256": "956f0be050b659e2fb16160c6fc4135afdea49df49066a01a4fcefa78d78891c"
+      },
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag2/result.json",
+        "sha256": "43e6301335d4a235eb37fb0f4aed641179d1c4f66f734668c444689a38216601"
+      }
+    ],
+    "source_prints": [
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag1/002-diagnostic-audit.stdout.txt",
+        "sha256": "5b0faef4d88c205548c4ed49b23c2fed8df497602f6f95584ff4cca793d73bdc"
+      },
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag2/002-diagnostic-audit.stdout.txt",
+        "sha256": "999598bd114d0a1c434e63e803827072bfc24f20a81e781a871c7248e57ccdbc"
+      }
+    ],
+    "current_actual_census": "Owncycle2independentcompleteclone135source surfaces: allfulltypes/levels/values/hints/safety/mutualmetadata match. Completedactualreturn fullPASSch05-mixed-return-fix03 verifiesall20selectedaxioms/genuineComparator/Lean/NanoDa/con-ron; old90/sixmismatchtextishistoricalshared-source diagnosticcontext only.",
+    "ordinary_syntax": "17literal source instance/type notation expansions including finite vector/scalar-form templates. All inline expressions are ordinary checked source terms; seven adjacent identical-context theorem-only namespace blocks are merged. No mathematical interface token, data declaration, proof premise or computational expression is omitted.",
+    "completed_source_proof_targets": [
+      {
+        "declaration": "Chapter02.PSCData.fiberRows._proof_1",
+        "exact_prop": "@ContinuousAdd.{0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Distrib.toAdd.{0} Real\n    (@NonUnitalNonAssocSemiring.toDistrib.{0} Real\n      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Real\n        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real\n          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real\n            (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))))))",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      },
+      {
+        "declaration": "Chapter02.PSCData.fiberRows._proof_2",
+        "exact_prop": "@RingHomCompTriple.{0, 0, 0} Real Real Real Real.semiring Real.semiring\n  Real.semiring (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      },
+      {
+        "declaration": "Chapter02.PSCAnchor.normalW._proof_1",
+        "exact_prop": "@SMulCommClass.{0, 0, 0} Real Real Real\n  (@Algebra.toSMul.{0, 0} Real Real Real.instCommSemiring (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring)\n    (@Algebra.id.{0} Real Real.instCommSemiring))\n  (@instSMulOfMul.{0} Real\n    (@Distrib.toMul.{0} Real\n      (@instDistribOfSemiring.{0} Real (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring))))",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      },
+      {
+        "declaration": "Chapter02.PSCAnchor.normalW._proof_2",
+        "exact_prop": "@ContinuousConstSMul.{0, 0} Real Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@instSMulOfMul.{0} Real Real.instMul)",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      },
+      {
+        "declaration": "Chapter05.PSQC.Mixed.pointW._proof_1",
+        "exact_prop": "@RingHomCompTriple.{0, 0, 0} Real Real Real Real.semiring Real.semiring\n  Real.semiring (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      },
+      {
+        "declaration": "Chapter05.PSQC.Mixed.couplingLinear._proof_1",
+        "exact_prop": "@ContinuousAdd.{0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Distrib.toAdd.{0} Real\n    (@NonUnitalNonAssocSemiring.toDistrib.{0} Real\n      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Real\n        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real\n          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real\n            (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))))))",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      },
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_1",
+        "exact_prop": "@SMulCommClass.{0, 0, 0} Real Real Real\n  (@Algebra.toSMul.{0, 0} Real Real Real.instCommSemiring (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring)\n    (@Algebra.id.{0} Real Real.instCommSemiring))\n  (@instSMulOfMul.{0} Real\n    (@Distrib.toMul.{0} Real\n      (@instDistribOfSemiring.{0} Real (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring))))",
+        "completion": "OrdinarycompletedMathlibproof; actual20rootfullgate/axioms/genuineComparator/all3kernels passed, exactmechanicalreceiptboundbelow.",
+        "role": "Source compiler proof support only, no mathematical research credit",
+        "historical_preparation_completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required"
+      }
+    ],
+    "curvature_fidelity": "Reuse exact ordinary full source spelling whose100source type/value/metadata fields matched in PSCcycle4diag2; own current full gate still required, no cross-packet PASS transfer.",
+    "monomorphic_universe_fidelity": "Five finite Real parents infer only literal zero universes; all nonzero printed levels retained. Generic curvature uses exact sourceu_1/DFunLike levels. Actual full comparison remains decisive.",
+    "formatting": "Repeated generated comments and redundant namespace boundaries removed; nine standard closed helper headers and five explicit source bodies reflowed to118columns. Seven equal adjacent theorem-only namespace contexts merged; every full original main header remains byte-identical.",
+    "computational_body_or_type_exemptions": false,
+    "main6fulltypes_repairedSolution_47sourcecopies_pins_axioms_checkers_unchanged": true,
+    "historical_preparation_current_actual_census": "90source interface types/levels/hints/safety/mutual names all match; six actual bodies differ only generated proof-name roles, including existing fiberRows._proof_1 with a different proposition; ALL needed source helper propositions, not just set differences, are reproduced explicitly."
+  },
+  "pre_first_gate_closed_proof_fidelity": "Confirmed current canonical shared definitions; initial preparation before any full check on this candidate.",
+  "current_repair_class": "Completed cycle2, actual ch05-mixed-return-fix03 full gate PASS; exact receipt bound below.",
+  "generated_helper_and_source_instance_context_total_cap": 5,
+  "retained_initial_failure": {
+    "path": ".usage/exports/project-s290/verification/ch05-mixed-return01/result.json",
+    "sha256": "40a8282e10be625acdf06863955361de5aa1cb5ce5890e966c7b76baae0368d8",
+    "passed": "All47canonical source modules and independent Challenge",
+    "failed": "Solution reachable_total_chain_bound wrapper named(s:=state) selected ambient dimension s:Nat; original source theorem built; no mathematical disproof or checker timeout override."
+  },
+  "repair01": {
+    "change": "Only direct source theorem application hs heps h replaces ambiguous named binder application. Full6source types, Challenge, sourcecopies, hypotheses/conclusions, imports, AxiomAudit, metadata/pins/checkers unchanged.",
+    "all_previous_failed_costs_preserved": true
+  },
+  "retained_pre_cycle01_closed_proof_preparation": {
+    "scope": "Only actual source-generated closed proof-name sharing in complete source definitions; mathematical definitions/types/hypotheses remain unchanged",
+    "current_complete_census": ".usage/exports/project-s290/ch05-notes/PSC-COMPLETE-CENSUS-FACTS02.json",
+    "census_sha256": "f6ad8b83a977ae26fbe1b2e7b1714f4ab3843ecc65874f5eee08d944c4b62dfe",
+    "exact_source_propositions_print_receipt_sha256": "75624cc8c3313dae25d420e4ea4e2d1ef697a06d8ee73c9bb41eeb72898a96b9",
+    "source_stdout_sha256": "fa816961852984b897b590609c60b9c112172356141bcac4cb8a132820e729c2",
+    "completed_source_proof_targets": [
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_2",
+        "exact_prop": "@ContinuousConstSMul Real Real\n  (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))\n  (@instSMulOfMul Real Real.instMul)",
+        "completion": "Ordinary checked infer_instance from existing Mathlib standard structures; no research axiom",
+        "role": "Necessary closed source proof support only, not research result"
+      },
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_3",
+        "exact_prop": "@ContinuousAdd Real\n  (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))\n  (@AddSemigroup.toAdd Real\n    (@AddMonoid.toAddSemigroup Real\n      (@SubNegMonoid.toAddMonoid Real\n        (@AddGroup.toSubNegMonoid Real (@AddCommGroup.toAddGroup Real Real.instAddCommGroup)))))",
+        "completion": "Ordinary checked infer_instance from existing Mathlib standard structures; no research axiom",
+        "role": "Necessary closed source proof support only, not research result"
+      }
+    ],
+    "local_instance_selection": "These exact completed source proofs are standard local instances before only the relevant mathematical namespace block. Every enclosing definition body remains genuinely recursively compared.",
+    "psqc_numeral_explicit": true,
+    "psqc_numeral_prop": "Nat.AtLeastTwo (1+1)",
+    "computational_body_or_type_exemptions": false,
+    "all_original_main_types_Solution_source_modules_pins_axioms_checkers_unchanged": true,
+    "source_helpers_not_guessed_or_unreachable": true
+  },
+  "cycle02_diagnostics_used": 1,
+  "cycle02_full_gates_used": 1,
+  "retained_repair01": {
+    "path": "/home/bernalde/repos/thesis_ai_remake/.usage/exports/project-s290/verification/ch05-mixed-return-fix02/result.json",
+    "sha256": "3d5de1a9784e9adc0d8d5fcdd0065c9ee2f07e335ea05c84fd94c7d59c3fa212",
+    "passed": "All47source/Challenge/repairedSolution/default,13axioms,6directfulltypeaudits",
+    "boundary": "PSCData.fiberRows computational source-name mismatch; not a disproof"
+  },
+  "own_complete_clone_match": {
+    "path": "/home/bernalde/repos/thesis_ai_remake/.usage/exports/project-s290/verification/ch05-mixed-return-c02-diag1/result.json",
+    "sha256": "a04c06d345231685403aae3b5560e6dacad09fd8458adff45a0a0cc3bba073c1",
+    "actual": "All135required source types/levels/values/hints/safety/mutual names match"
+  },
+  "controls_scope": "The copied Chapter05PSQCMixedControlData.lean and Chapter05PSQCMixedControls.lean contain the concrete mixed context, selected PSC source entry and positive-scale row, restoration and feasible events, fractional initialization, and an execution that returns a stored exact optimum after three decisions. Chapter05PSQCControlData.lean supplies scalar quadratic support used by these controls. These finite controls retain their stated scopes; they do not cover every admissible selector or authenticate historical solver computations.",
+  "historical_preparation_ordinary_repair_cap": 2,
+  "historical_preparation_generated_helper_repair_cap": 5,
+  "historical_preparation_repair_cap_scope": "This preparation pass; all attempts retained; no resets by wrappers/agents",
+  "historical_preparation_cycle02_full_gates_used": 0,
+  "historical_preparation_current_repair_class": "Exact source generated-proof/instance argument spelling,cycle2of5",
+  "current_author_repair_policy": {
+    "source_faithful_generated_helper_and_instance_context_total_cycles": 5,
+    "actual_cycles_consumed": 2,
+    "final_cycle_diagnostics_used": 1,
+    "final_cycle_full_gates": 1,
+    "full_receipt": "verification/ch05-mixed-return-fix03/result.json",
+    "reset_by_wrapper_agent_or_category": false,
+    "source_mathematics_pins_axioms_and_all_checkers_unchanged": true,
+    "unrelated_substantive_repair_policy": "Separate ordinary two-round rule remains; no general research or checker waiver.",
+    "state": "Completed actual full mechanical PASS; no further repair run required for this packet.",
+    "counter_basis": "Explicit coordinator-supplied cycle/diagnostic accounting, independently closed against retained attempt histories; not inferred from a filename."
+  },
+  "historical_preparation_source_first_independent_review": "Coordinator-owned future gate; no prior science relabeled as this packet review",
+  "lean_build_run": true,
+  "axiom_check_run": true,
+  "comparator_run": true,
+  "mechanical_verification": {
+    "record": "PROJECT-S290 verification/ch05-mixed-return-fix03/result.json",
+    "sha256": "8a91c66c2c0699213a988bd46552189618949d6d1783ab1259112554f2252b28",
+    "state": "PASS_BUILD_AXIOMS_SANDBOXED_COMPARATOR_LEAN_NANODA_CONRON",
+    "actual_lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "source_build": "Candidate project sources built explicitly; unchanged exact local outputs and pinned upstream caches may be reused, with upstream cache mounted read-only",
+    "cold_rebuild_claimed": false,
+    "serial_module_order": [
+      "Chapter02",
+      "Chapter02Model",
+      "Chapter02ESH",
+      "Chapter02Epigraph",
+      "Chapter02Restoration",
+      "Chapter02KKTCuts",
+      "Chapter02Slater",
+      "Chapter02FiniteCone",
+      "Chapter02PolyhedralNormal",
+      "Chapter02MultiplierExistence",
+      "Chapter02WeightedRestoration",
+      "Chapter02PSCModel",
+      "Chapter02PSCOrder",
+      "Chapter02PSCExamples",
+      "Chapter05",
+      "Chapter05QuadraticAnalytic",
+      "Chapter05QuadraticScale",
+      "Chapter05PSQCControlData",
+      "Chapter05PSQCAnalytic",
+      "Chapter05PSQCRows",
+      "Chapter02PSCEnvelope",
+      "Chapter02PSCAttainment",
+      "Chapter05PSQCGeometry",
+      "Chapter05PSQCMaster",
+      "Chapter02PSCKKT",
+      "Chapter02PSCSource",
+      "Chapter05PSQCSource",
+      "Chapter05QuadraticMaster",
+      "Chapter06",
+      "Chapter03OAKKTSource",
+      "Chapter05QOAModel",
+      "Chapter05QOAAvailability",
+      "Chapter05PSQCMixedModel",
+      "Chapter05PSQCMixedControlData",
+      "Chapter05QOAFiber",
+      "Chapter03OAKKT",
+      "Chapter03OAKKTMaps",
+      "Chapter03OAExecModel",
+      "Chapter03OAExecHistory",
+      "Chapter03OAExecKKT",
+      "Chapter03OAExecState",
+      "Chapter05QOAState",
+      "Chapter05QOAReturn",
+      "Chapter05PSQCMixedState",
+      "Chapter05PSQCMixedMaster",
+      "Chapter05PSQCMixedReturn",
+      "Chapter05PSQCMixedControls",
+      "Challenge",
+      "Solution"
+    ],
+    "steps": [
+      {
+        "label": "lean-version",
+        "exit_code": 0,
+        "elapsed_seconds": 0.040065889013931155,
+        "stdout_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3349443519255146,
+        "stdout_sha256": "0f1ae9b6750da7b2737b6cda7c013ede6e99dd8a07a1f560b7157ff275de80f1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02Model",
+        "exit_code": 0,
+        "elapsed_seconds": 1.350217001978308,
+        "stdout_sha256": "1d8ec2f25ce635ac0b7a522af3f8ae8e40ac2d219ff035e713492f9c1ad0da93",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02ESH",
+        "exit_code": 0,
+        "elapsed_seconds": 1.2933547319844365,
+        "stdout_sha256": "6bd80ac45149602fbf5d55c1aaf448a45c6d017ad2f6a9865970a2d6af0601bd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02Epigraph",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3084127749316394,
+        "stdout_sha256": "a4e1ceb0d0a05a15b73814f91a6575d8823d0743a5d6b47feae7cf1bb49735f3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02Restoration",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3017840289976448,
+        "stdout_sha256": "ffb416c3e4c7e1064c1b943d154b1e72921a4a00b2d8e094620e5e7b68156429",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02KKTCuts",
+        "exit_code": 0,
+        "elapsed_seconds": 1.2984912109095603,
+        "stdout_sha256": "e29437dc4da80d5cd747e5162112c15db2ac88edb5b66718f46c9474ca414443",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02Slater",
+        "exit_code": 0,
+        "elapsed_seconds": 1.5019652009941638,
+        "stdout_sha256": "7770e818c03c68835ade7b5bc29a95f2dd90c62d2b9751f7dc1b7f9ca1ba5c66",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02FiniteCone",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7542857460211962,
+        "stdout_sha256": "f16431f81021552a2cc33189f8228fd1716fbf093f422c25feb50afbb8094266",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PolyhedralNormal",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7782650769222528,
+        "stdout_sha256": "cd80e7a4c31a7dc0dd0351d6392266c6c1eb795a3a607d7daf3330c67576158d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02MultiplierExistence",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6502605320420116,
+        "stdout_sha256": "088e93c2d0989e89f44fef017ac8f4f03ef57de004b24be105871c046215eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02WeightedRestoration",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6680544979171827,
+        "stdout_sha256": "ef64f38f7071cc11c989254b1446f0c7556234acb3efbd026c2d378c7e5e03ec",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCModel",
+        "exit_code": 0,
+        "elapsed_seconds": 1.705789059982635,
+        "stdout_sha256": "fe50a783ceca6936fd97d91064b24313bf5e007cef43269dea2f2ed22c2c1422",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCOrder",
+        "exit_code": 0,
+        "elapsed_seconds": 1.8283548459876329,
+        "stdout_sha256": "a3e59063350cbd68b73d80b647ed87d9827e3e7d7ba0303d80c4ed2186f9546b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCExamples",
+        "exit_code": 0,
+        "elapsed_seconds": 1.782941146986559,
+        "stdout_sha256": "3e982dae07dff286c5fe60e7b1c519e9d31dc3dec83d7b1c09daab18f140d68d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05",
+        "exit_code": 0,
+        "elapsed_seconds": 0.8909406380262226,
+        "stdout_sha256": "49a43a56bc3a4c76e4fd48069b62d1e0d8fe259363c0d14d978a87500dff5428",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QuadraticAnalytic",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3277739849872887,
+        "stdout_sha256": "bd68cca4574aaf42f4d54a8f51a4e6195d075c43b805b5460d4941afa57596c5",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QuadraticScale",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3094954109983519,
+        "stdout_sha256": "8dda00593f946a4e33096a35e6dab154294e1a3743f62597b82c48f906804b22",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCControlData",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7074666579719633,
+        "stdout_sha256": "8a5634192bfe10b07cd09c3b5113b7fa661974d87ecc6c9dd26c27afcd6f6b70",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCAnalytic",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7112095340853557,
+        "stdout_sha256": "ae04168e28029a4f9357999039eaf01e9b48520a138ed374d133f6bc0e8b4bc1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCRows",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7235787060344592,
+        "stdout_sha256": "006a2d6d2d84ae3a410be8ee5e6207f317f02ef01e35679906f7233dab7fc22c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCEnvelope",
+        "exit_code": 0,
+        "elapsed_seconds": 1.2981556250015274,
+        "stdout_sha256": "bbe3b1cb4f63bd7381e10864f28331c0334676475d576dcab80f36b22305cc50",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCAttainment",
+        "exit_code": 0,
+        "elapsed_seconds": 1.722972859046422,
+        "stdout_sha256": "badfad2846420ec5420ba61626ea05b25979f4b1e58bd8f73929a65c59031a75",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCGeometry",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7358849450247362,
+        "stdout_sha256": "fcf01a1cd603c537f1201b2f0ba51e5bd4ed366ba6de556d1297adedf3973526",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMaster",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7393919030437246,
+        "stdout_sha256": "a4fde6be2fcb9290d51b9056c69d8357b21c098f4f90887d6198e327af92a992",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCKKT",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7247656059917063,
+        "stdout_sha256": "39aaa037a1e7970fb988b17f2b82d063283877000b12ddc7bec42aaea736cf1c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02PSCSource",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7210784340277314,
+        "stdout_sha256": "d93a12a4f50d57c3804067aadea9a325bea50df9b78982b88549af28b3b24f78",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCSource",
+        "exit_code": 0,
+        "elapsed_seconds": 1.8085166841046885,
+        "stdout_sha256": "6bb77acadfe61d748558b529a687af53c679d307c68fc4f95adb5c9784efd42a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QuadraticMaster",
+        "exit_code": 0,
+        "elapsed_seconds": 1.297658898984082,
+        "stdout_sha256": "ee5eac9436d9e7ac8ef8d1db5968300729ad38b21ec9f49a948078ca47f723cf",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter06",
+        "exit_code": 0,
+        "elapsed_seconds": 1.4564355650218204,
+        "stdout_sha256": "4cd3d68fbc70a330dc76261a1eec1c381909278aed9e15403637ca8b724f89ed",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAKKTSource",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6883388229180127,
+        "stdout_sha256": "bbc8f82229751bb287dddb3231a84b65c616848f5fdd3a4098ac449186e905a4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QOAModel",
+        "exit_code": 0,
+        "elapsed_seconds": 1.688942716922611,
+        "stdout_sha256": "3eaabbac99303b74c2cf175bde71cbbdde1e3e85cf1f4fab9f16412e45a95f33",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QOAAvailability",
+        "exit_code": 0,
+        "elapsed_seconds": 1.673041125992313,
+        "stdout_sha256": "0f7ec52cdbd2ad56b0ce8eca8e41328b2171d8faaf6bde2f086ee2c453c84816",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMixedModel",
+        "exit_code": 0,
+        "elapsed_seconds": 1.709855244960636,
+        "stdout_sha256": "8a84b1bd2879f1bce2de366657ec809b871480c57e53f2aaf250c0ceef592578",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMixedControlData",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6986754429526627,
+        "stdout_sha256": "6a18cdcaa391d71fd00ad728d09816c9ae3a07b107fa028fb7e7f6dffe8f6628",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QOAFiber",
+        "exit_code": 0,
+        "elapsed_seconds": 1.69885649101343,
+        "stdout_sha256": "b6c019a66456f7e8d24266fd15a416fb05604815bfaf035dedb89f02098662f9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAKKT",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7256404110230505,
+        "stdout_sha256": "0033b781462fbf12c1da79ec5af3cda2bcf09559bc27515f991cae16b536eea4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAKKTMaps",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7031649859854952,
+        "stdout_sha256": "e1efcc7b216368e8f561d7fc79899e3eb9a75d033f69da5c2deedc944a9b95ca",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAExecModel",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6914636029396206,
+        "stdout_sha256": "e257a37b615f8187d08fbc986e0de327eb66abdf1c91d4d910b6a7468b05702b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAExecHistory",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7180957790696993,
+        "stdout_sha256": "c4b784f47958fd4c488c51830e9b40fce34e28083124bf213914102dff544059",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAExecKKT",
+        "exit_code": 0,
+        "elapsed_seconds": 1.695934597053565,
+        "stdout_sha256": "5adef68ea42e5dcb61e061b85a1f093e388f47741cb629e5f5bae77e90a8671f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter03OAExecState",
+        "exit_code": 0,
+        "elapsed_seconds": 1.708239597035572,
+        "stdout_sha256": "beda6ee5af3afa35f5bd8b6ba9644c4e60c047ab874fe2ddb461d7d71ba421d3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QOAState",
+        "exit_code": 0,
+        "elapsed_seconds": 1.706022002035752,
+        "stdout_sha256": "053cf5d20a608a92dfde2ddfda315c8a7b5cd254e945b8a3b5f3f07ced37b5bb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05QOAReturn",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7201501580420882,
+        "stdout_sha256": "9276576e9aaf811852a5a54bb689ea802ed9b01360db0f9666edfa73845172b3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMixedState",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7190049230121076,
+        "stdout_sha256": "055e04f498a08d9edf4be741fba92d6479dcb013a1bf4435221871aaad72c570",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMixedMaster",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6832099710591137,
+        "stdout_sha256": "b7d5ff3e17aed42512b6fe43fa0e971dc85a438dc7bdd5e8f6caf9bc7b6d99c5",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMixedReturn",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6808611899614334,
+        "stdout_sha256": "f1c985511f2b78afbf258b68c36dfdba86c5b63bb8c0ea7d3b5bfcb0583c6361",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter05PSQCMixedControls",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6758347899885848,
+        "stdout_sha256": "0d05a52fe9c83c97139dff605ca84c53e83489f89b935338a9dda94bf097321b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Challenge",
+        "exit_code": 0,
+        "elapsed_seconds": 16.67829294607509,
+        "stdout_sha256": "a9b57d9b1bac2c9cf8746ebe693b3b1e7107fa440830ddb2a0694814d013e476",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Solution",
+        "exit_code": 0,
+        "elapsed_seconds": 1.924003302003257,
+        "stdout_sha256": "e256a3abbf4ae443dbfe54e1d390d9fecefba88e11973b65f0544db35fe6aeb8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "default-build",
+        "exit_code": 0,
+        "elapsed_seconds": 4.743091339012608,
+        "stdout_sha256": "e1802a4bb179057d443da87cf2ab2c28a141c68fd4c8b66176102aaa5e403bbf",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "axioms",
+        "exit_code": 0,
+        "elapsed_seconds": 3.3591641469392926,
+        "stdout_sha256": "fffbab6a3ec53803be184403ec3c89f513ce12b1a29aba2475503af9becdff8b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "comparator",
+        "exit_code": 0,
+        "elapsed_seconds": 89.58497726300266,
+        "stdout_sha256": "a252567d55cd23e5b66b26d3f708d03ae029773c266f054075625e8a1aeff6a9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "solution_axioms": {
+      "Chapter02.psc_entry_exists_of_minimum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.r_onV": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.t_onV": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.palomar_source_initialized_return": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_finite_return": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_integer_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.palomar_initialization_exists": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.palomar_reachable_total_chain_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.Exec.palomar_stored_zero_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.Quadratic.curvature._proof_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.Quadratic.curvature._proof_3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter02.PSCData.fiberRows._proof_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter02.PSCData.fiberRows._proof_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter02.PSCAnchor.normalW._proof_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter02.PSCAnchor.normalW._proof_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.pointW._proof_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.PSQC.Mixed.couplingLinear._proof_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Chapter05.Quadratic.curvature._proof_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "completed_utc": "2026-11-07T01:40:58.213507+00:00",
+    "resources": {
+      "memory_max": 12884901888,
+      "swap_max": 0,
+      "cpu_max": [
+        200000,
+        100000
+      ],
+      "memory_peak_bytes": 1556045824,
+      "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+    },
+    "kernels_passed": [
+      "Lean default",
+      "NanoDa",
+      "con-ron"
+    ],
+    "source_header_scanner_sha256": "6919911f9905fcc9f01cac96e8c98a348a192a5550a10d127b0b3ced2d74bc5a",
+    "warning_free_claimed": false,
+    "limits": [
+      "Retained actual logs may include linters, deliberate Challenge placeholder warnings and informational kernel notices.",
+      "Unchanged exact local outputs and pinned read-only upstream caches may be reused.",
+      "Runtime, compiler, upstream cache and checker binary trust remain; independent reviewer inspected receipts, did not rerun checks."
+    ]
+  },
+  "unchanged_proof_compiler_inputs": {
+    "Chapter03OAExecHistory.lean": "1ad7df616509de21c6c0b38ea17c41d4ae4f93fc30febb9b81c43001ed058231",
+    "Chapter02PolyhedralNormal.lean": "750bd1202fb1e15feae39d7f7e463c9e5958208ecc09405bef93c6c4abe3e96d",
+    "Chapter05PSQCMixedReturn.lean": "9fe2b0624f319555d05075f7d1fb1a45e6a6ac50557da8dc2cf350d628705a84",
+    "Chapter05QuadraticAnalytic.lean": "f84d2cb73536b750d23f3969b3bff950ed0c1515586ca534566744780d55f5a9",
+    "Chapter05QOAReturn.lean": "8079970877621615d02874cd728f2df9fd2b20912d4dd316c73173368b73f661",
+    "Chapter02PSCAttainment.lean": "01303176dbdac2dcba1628865de1e05059f61142d70ab3a8ddb4336d037be1b1",
+    "Chapter02WeightedRestoration.lean": "18873e7c98fc3c8ef1c0b3861a22500167eabf0e9daf8e0e83bbd398ec07a6b5",
+    "Chapter05QOAModel.lean": "e1d2fb1985b403c84da4ed7b5ddf04d515e758cef669236b8e7a9dd7c86f064d",
+    "Chapter05PSQCMixedModel.lean": "c4d1c7226ae81fbb62bed207fff6a1ce68744d86c01a13115ca84f2a7bb32d4c",
+    "Chapter05QuadraticMaster.lean": "234a69ad046b146ede60faa0cfdd0bd9ddc5bc6275accc1cf865994766356695",
+    "Chapter02PSCKKT.lean": "a6efdde13167fad0c227804c7eab7822a8f8c0351678dcae05f7a81843c7ae62",
+    "Chapter05PSQCRows.lean": "721a757d7d85be8300f158e0ac1a5a2134e8de4a64f2e02fd027c37a39b2f985",
+    "Chapter05PSQCSource.lean": "6345ca3fa66bb03e3b04135d65f31fde5fcc3ca29a44f31229b41862fca9963e",
+    "Chapter02FiniteCone.lean": "aacd4c68aa75135a62e607a9e29f71812beb7d19a4f118955d0fbb58dfdf51e5",
+    "comparator.json": "348d03f4d192f8311384c3fa0d60c45d09f3faa44116dc249c2945bf2a47ac59",
+    "lake-manifest.json": "d71cabf5f8084ece3ff62e5ffd136a0cfb4eb659e2062b73834c7ab7c3682259",
+    "Chapter05QuadraticScale.lean": "f86bf9075efc68b4f6b0c5826d98b2cdb09ab9327e7138cfd626d47dce4dbb0c",
+    "Chapter06.lean": "122ae13acb2cbed00636659cda23e01328d5ae6b16d7f63d96d509a4e354fb06",
+    "Solution.lean": "15bd9e4604dc3f703fc39666ab583b1816f2beeee29b0d889b9feaf07d61732b",
+    "Chapter05PSQCGeometry.lean": "2775b64c689b5ccc317297805cb03c653029ee6878533319ba7af1c4b71a2d26",
+    "Chapter05QOAState.lean": "a2ef379621a404966a842e1c03e5e93e208cb70bd3aa814c8c69918c2df46fc9",
+    "Chapter03OAExecKKT.lean": "6c257391a60cfa59fe74f918b184d88515c3e7d35f86b3c9f64a2a9de7ca1147",
+    "Chapter02MultiplierExistence.lean": "837e5c82c134d5ceb20555509e292800c2093761c08d03db1f5183f5b87cb309",
+    "Chapter03OAKKTSource.lean": "6522ce5f941d412672da612bfa4825b786cd389c21c1256c50a98345b53c294e",
+    "Chapter05QOAAvailability.lean": "94d5adb6b533f184d6653432167bef9f593025cf692b03508fe94d536e24d4fd",
+    "Chapter05PSQCAnalytic.lean": "06c07fd05bf264b2a95d703c744712cb877866a9860a2cebfe121155187c4d34",
+    "Chapter02ESH.lean": "bbbeafd872d2a35ecb517442ba88525333027cded0a95b5e2dc64e7cd0d251b1",
+    "Chapter02PSCExamples.lean": "a088cdc0eecf380f8dfa1065c8cd7c063ea696db0ab10f3eab719000a9c43687",
+    "Chapter02.lean": "3019ef1caad4ab531143bd937fae56812bb9959a658bbe7368b5d5c761cc08af",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "Chapter05PSQCMixedState.lean": "0982f77097eb1e96ebc8847357051ec4f33406c8e3a122d62ad4d2662d7d9ccb",
+    "Chapter02Slater.lean": "b922ec79cb369afb10a9ddcb7bd92041ae6b89690b74166106007b00e1cfbf69",
+    "Chapter02KKTCuts.lean": "776aa79ceeb5043ab19fb0da4f1e2a1fdfd7b26776239e84b5d407f426a60469",
+    "Chapter03OAKKTMaps.lean": "6019958824515d515acf1f977aca0b0ba5f7a088dbe667f6279073ca0962848b",
+    "Chapter05PSQCMixedControls.lean": "fb6d70a1bb3d5e12c05c735bf7c07b7207d17729fd55e919501b371b39798c7a",
+    "Chapter05.lean": "28d89d36da70231a2ae011646a221392b6ee1b420515c8967a8951010f1a9919",
+    "Chapter05PSQCMaster.lean": "4a20bd43b7ddebee31d0f9edcd23752ebfb45eb0d7b827ee64c4120b9137751c",
+    "Chapter02Model.lean": "01043a5cc7eb7291f008533cf2c8276773368541a7a15ef83756f50fc6f3a535",
+    "Chapter02Epigraph.lean": "000cf084cf20d689b89f8a14c2a58e495bf04390b7093b58d378861f88395c61",
+    "Chapter05PSQCMixedControlData.lean": "fccb7ec404c65d01280e7ccb29db6caf3012c7bbf9917cb16b55265b6bc33600",
+    "Chapter02PSCModel.lean": "f69cc4102e7737d49af625b044f40ba9310ded69a6f1471052f12f6bd645b9fa",
+    "Chapter05PSQCMixedMaster.lean": "941a9b55dc40e3c1d65c448263168fd75ae5a29daeee58d077ea6a25060a25c4",
+    "Chapter02Restoration.lean": "81cd49047bfa2792e3c15858baa72a653e6caa1456b9e84f93cc38d1257a97b2",
+    "Chapter05PSQCControlData.lean": "5cf025687208b70f5dbf3cc57215f8707d05265d714ed477124e3eb680179fec",
+    "Chapter02PSCOrder.lean": "cacc8740081543c3883329cecc37c6840249828e64517a3700af811e1ddc73c4",
+    "Chapter02PSCEnvelope.lean": "f4920c19a72904c123b79af0130b9174a355f07c4b66e7cd81b365791344e763",
+    "Challenge.lean": "5066db8c87ded62cd8c05485bc840a875ebebd4e04d8c87a5bc190a485d28da4",
+    "Chapter03OAExecModel.lean": "39f51e88baf91571861491d201e7bc57249cec1ccefac5408ca396c00adca74c",
+    "AxiomAudit.lean": "eaebac3b3481b561ce588d85ba5900551a6f4a6a9b3fec8fcbb042a76fec8d6f",
+    "Chapter02PSCSource.lean": "b02aab74ddee36b43b650587251d86c25a781f8077d6e989ed9cce60eec02816",
+    "Chapter05QOAFiber.lean": "425d4cf801f03c01b3ba434367e2f89b62ed90489ecb7e47e73c3ed64c60abab",
+    "Chapter03OAExecState.lean": "87242aea6786cdf6977496d9548f6c4b8b9d5dc0b2b101f007ceabc823188765",
+    "Chapter03OAKKT.lean": "e20cc3da304a6c3de67e9b8f07f0c504fdee04ca6a9a23f786a95f4a9a419995",
+    "lakefile.toml": "cd5f28528eaee7b64912e8a919c331f5fec67f98b1d5cc0c024bb703cab9eac4"
+  },
+  "additional_unchanged_diagnostic_inputs": {},
+  "documentary_closure": "Coordinator retains independent exact-delta closure separately; this file does not certify its own successor.",
+  "new_public_commit": false,
+  "submitted": false,
+  "registered": false,
+  "historical_preparation_completed_closed_source_proof_fidelity": {
+    "scope": "Complete ordinary source types/lambda bodies of fiberRows,normalW,normalV,pointW,couplingLinear and curvature, with exact source proof arguments and literal source instance syntax",
+    "source_receipts": [
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag1/result.json",
+        "sha256": "956f0be050b659e2fb16160c6fc4135afdea49df49066a01a4fcefa78d78891c"
+      },
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag2/result.json",
+        "sha256": "43e6301335d4a235eb37fb0f4aed641179d1c4f66f734668c444689a38216601"
+      }
+    ],
+    "source_prints": [
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag1/002-diagnostic-audit.stdout.txt",
+        "sha256": "5b0faef4d88c205548c4ed49b23c2fed8df497602f6f95584ff4cca793d73bdc"
+      },
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag2/002-diagnostic-audit.stdout.txt",
+        "sha256": "999598bd114d0a1c434e63e803827072bfc24f20a81e781a871c7248e57ccdbc"
+      }
+    ],
+    "current_actual_census": "90source interface types/levels/hints/safety/mutual names all match; six actual bodies differ only generated proof-name roles, including existing fiberRows._proof_1 with a different proposition; ALL needed source helper propositions, not just set differences, are reproduced explicitly.",
+    "ordinary_syntax": "17literal source instance/type notation expansions including finite vector/scalar-form templates. All inline expressions are ordinary checked source terms; seven adjacent identical-context theorem-only namespace blocks are merged. No mathematical interface token, data declaration, proof premise or computational expression is omitted.",
+    "completed_source_proof_targets": [
+      {
+        "declaration": "Chapter02.PSCData.fiberRows._proof_1",
+        "exact_prop": "@ContinuousAdd.{0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Distrib.toAdd.{0} Real\n    (@NonUnitalNonAssocSemiring.toDistrib.{0} Real\n      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Real\n        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real\n          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real\n            (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter02.PSCData.fiberRows._proof_2",
+        "exact_prop": "@RingHomCompTriple.{0, 0, 0} Real Real Real Real.semiring Real.semiring\n  Real.semiring (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter02.PSCAnchor.normalW._proof_1",
+        "exact_prop": "@SMulCommClass.{0, 0, 0} Real Real Real\n  (@Algebra.toSMul.{0, 0} Real Real Real.instCommSemiring (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring)\n    (@Algebra.id.{0} Real Real.instCommSemiring))\n  (@instSMulOfMul.{0} Real\n    (@Distrib.toMul.{0} Real\n      (@instDistribOfSemiring.{0} Real (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter02.PSCAnchor.normalW._proof_2",
+        "exact_prop": "@ContinuousConstSMul.{0, 0} Real Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@instSMulOfMul.{0} Real Real.instMul)",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter05.PSQC.Mixed.pointW._proof_1",
+        "exact_prop": "@RingHomCompTriple.{0, 0, 0} Real Real Real Real.semiring Real.semiring\n  Real.semiring (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter05.PSQC.Mixed.couplingLinear._proof_1",
+        "exact_prop": "@ContinuousAdd.{0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Distrib.toAdd.{0} Real\n    (@NonUnitalNonAssocSemiring.toDistrib.{0} Real\n      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Real\n        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real\n          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real\n            (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_1",
+        "exact_prop": "@SMulCommClass.{0, 0, 0} Real Real Real\n  (@Algebra.toSMul.{0, 0} Real Real Real.instCommSemiring (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring)\n    (@Algebra.id.{0} Real Real.instCommSemiring))\n  (@instSMulOfMul.{0} Real\n    (@Distrib.toMul.{0} Real\n      (@instDistribOfSemiring.{0} Real (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      }
+    ],
+    "curvature_fidelity": "Reuse exact ordinary full source spelling whose100source type/value/metadata fields matched in PSCcycle4diag2; own current full gate still required, no cross-packet PASS transfer.",
+    "monomorphic_universe_fidelity": "Five finite Real parents infer only literal zero universes; all nonzero printed levels retained. Generic curvature uses exact sourceu_1/DFunLike levels. Actual full comparison remains decisive.",
+    "formatting": "Repeated generated comments and redundant namespace boundaries removed; nine standard closed helper headers and five explicit source bodies reflowed to118columns. Seven equal adjacent theorem-only namespace contexts merged; every full original main header remains byte-identical.",
+    "computational_body_or_type_exemptions": false,
+    "main6fulltypes_repairedSolution_47sourcecopies_pins_axioms_checkers_unchanged": true
+  },
+  "coordinator_documentary_responses": {
+    "MIXED-RETURN-DOC01": "Allthreeinitializationbranches explicit: emptyrelaxationinfeasible, admittedintegralmin directexactoriginalminimumwithoutstored-eventorloopprovenance, fractionalbranchmixedloopinfeasibleorstoredfeasibleepsilon-optimum/exactepsilon0. Loopcountsqualified.",
+    "MIXED-RETURN-DOC02": "Actualreceipt/unchangedcompilerinputs, cycle2of5withrepair1 retained,currentownone135surfaceclone+onefullPASS; priorpending/zero/caps/90sixmismatchfields historical. Existingbefore-fullcorrectcontrols+unrunworkflowwording preserved.",
+    "MIXED-RETURN-DOC03": "NamedQG1992andSu2015backgroundcredits withheld1991/listed2014version/accesslimits,no newprimaryjournalbyteauthorshiporendorsementclaim.",
+    "originating_closure": "Pendingexactindependentdocumentarydelta/exportclosure; originalverdict/findingsremainunmodifiedhistoricalrecords."
+  }
+}

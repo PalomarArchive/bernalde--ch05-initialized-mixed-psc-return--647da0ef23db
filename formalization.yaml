@@ -1,0 +1,278 @@
+version: v0.4
+project:
+  name: Initialized mixed PSC and quadratic OA finite stored return
+  description: 'The actual mixed-history recursion has its own master/state/reachability and accepts every
+    exact selector and valid finite pool. Initialization has three branches: an empty relaxation certifies
+    original infeasibility; an admitted integral relaxation minimizer returns a direct exact original
+    minimum without stored-event provenance or loop decisions; fractional initialization runs the mixed
+    loop, yielding certified infeasibility or a stored original-feasible epsilon-optimum with retained
+    decorated-event provenance, exact at epsilon zero. The bound activeY.card+1<=integers.card+1 concerns
+    main loop decisions in the loop branch, not all pooled fixed solves or initialization.'
+  authors:
+  - David E. Bernal Neira
+  responsible_maintainers:
+  - David E. Bernal Neira
+  license: Apache-2.0
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+  - math.OC
+  msc2020:
+  - 90C11
+  - 90C30
+sources:
+- title: Modern computational approaches to nonlinear discrete optimization and applications in process
+    systems engineering
+  authors:
+  - David E. Bernal Neira
+  type: other
+  relationship: adapts
+  location: Carnegie Mellon University, Ph.D. thesis,2021, Chapter5; original qcoa.tex qcoa.tex738–773
+    and793–860; thesis indexed return, held submission PDF29–30 and version-of-record PDF12 section5.4
+    distinguish stored best-feasible NLP handling.
+  note: Original thesis/archive version, distinct from journal and submission. Source documents cited,
+    not redistributed. Qualified mathematical scopes and original/refuted/empirical dispositions remain
+    distinct.
+- title: Improved quadratic cuts for convex mixed-integer nonlinear programs
+  authors:
+  - Lijie Su
+  - Lixin Tang
+  - David E. Bernal
+  - Ignacio E. Grossmann
+  type: paper
+  relationship: adapts
+  id: doi:10.1016/j.compchemeng.2017.10.011
+  location: Computers & Chemical Engineering109(2018),77–95; version of record, held local19-page PDF.
+    qcoa.tex738–773 and793–860; thesis indexed return, held submission PDF29–30 and version-of-record
+    PDF12 section5.4 distinguish stored best-feasible NLP handling.
+  note: Joint original research credit. Current theorem statements preserve the accepted formal qualifications;
+    no unchanged-final-paper theorem or coauthor endorsement is claimed.
+- title: Improved quadratic cuts for convex mixed-integer nonlinear programs — held author submission
+  authors:
+  - Lijie Su
+  - Lixin Tang
+  - David E. Bernal
+  - Ignacio E. Grossmann
+  type: other
+  relationship: background
+  location: Held author-hosted submission manuscript; local version inventory records PDF creation2017-08-08,
+    not an independently established submission date. qcoa.tex738–773 and793–860; thesis indexed return,
+    held submission PDF29–30 and version-of-record PDF12 section5.4 distinguish stored best-feasible NLP
+    handling.
+  note: Submission and version-of-record statements/locations remain separate. No claim that review caused
+    an observed version difference.
+- title: An LP/NLP based branch and bound algorithm for convex MINLP optimization problems
+  authors:
+  - I. Quesada
+  - I. E. Grossmann
+  type: paper
+  relationship: background
+  id: doi:10.1016/0098-1354(92)80028-8
+  location: Computers & Chemical Engineering16(10–11)(1992),937–947; original qcoa.tex138/795 and bibliography
+    quesada1992lp. Separately held1991 author report retains its own version identity.
+  note: Named PSC/LP-NLP background credit. This documentary addition uses the original bibliography and
+    bounded publisher metadata, not a fresh full-primary theorem comparison. No whole-paper formalization,
+    unchanged-final-paper guarantee, new formalization authorship or endorsement.
+- title: Computational strategies for improved MINLP algorithms
+  authors:
+  - Lijie Su
+  - Lixin Tang
+  - Ignacio E. Grossmann
+  type: paper
+  relationship: background
+  id: doi:10.1016/j.compchemeng.2015.01.015
+  location: Computers & Chemical Engineering75(2015),40–48; original qcoa.tex237/241/674/795/847 and bibliography
+    Su2015. The author-hosted index separately labels a manuscript submitted2014.
+  note: Named background credit from original chapter/bibliography, corroborated by author publication
+    listings; no fresh full-primary journal-text authentication in this credit update. Author-hosted2014
+    manuscript and2015 publication are not identified byte-for-byte. No new formalization authorship,
+    theorem equivalence or endorsement.
+status:
+  scope: 'The actual mixed-history recursion has its own master/state/reachability and accepts every exact
+    selector and valid finite pool. Initialization has three branches: an empty relaxation certifies original
+    infeasibility; an admitted integral relaxation minimizer returns a direct exact original minimum without
+    stored-event provenance or loop decisions; fractional initialization runs the mixed loop, yielding
+    certified infeasibility or a stored original-feasible epsilon-optimum with retained decorated-event
+    provenance, exact at epsilon zero. The bound activeY.card+1<=integers.card+1 concerns main loop decisions
+    in the loop branch, not all pooled fixed solves or initialization. Every Context, seed/fiber/restoration/scale/CQ/history/selector/attainment
+    condition is retained. Feasible events contribute selected PSC objective rows; restoration contributes
+    OA constraints only; the seed persists. Main-decision bounds do not bound all pooled fixed solves.
+    No old all-OA execution theorem is silently applied to a different master, and source six-method suite,
+    initial-PSC variants, numerical tolerances, vertex/grid recipes and historical experiments remain
+    outside scope.'
+  main_results:
+  - declaration: Chapter05.PSQC.Mixed.Exec.palomar_source_initialized_return
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: Chapter05.PSQC.Mixed.Exec.palomar_source_selector_finite_return
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: Chapter05.PSQC.Mixed.Exec.palomar_source_selector_integer_bound
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: Chapter05.PSQC.Mixed.Exec.palomar_initialization_exists
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: Chapter05.PSQC.Mixed.Exec.palomar_reachable_total_chain_bound
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: Chapter05.PSQC.Mixed.Exec.palomar_stored_zero_exact
+    file: Solution.lean
+    comparator_config: comparator.json
+  package_verification: Completed actual local checks and bounded independent review; exact evidence in
+    VERIFICATION.json. Exact documentary/export closure is separately retained by coordinator; all new
+    external stages remain unperformed.
+  support_obligations:
+  - declaration: Chapter02.psc_entry_exists_of_minimum
+    role: Necessary exact source proposition consumed by a computational definition or dependent source
+      type; not a research contribution. Completed unchanged source proof is exported by Solution and
+      checked under the same policy.
+  - declaration: Chapter05.PSQC.r_onV
+    role: Necessary exact source proposition consumed by a computational definition or dependent source
+      type; not a research contribution. Completed unchanged source proof is exported by Solution and
+      checked under the same policy.
+  - declaration: Chapter05.PSQC.t_onV
+    role: Necessary exact source proposition consumed by a computational definition or dependent source
+      type; not a research contribution. Completed unchanged source proof is exported by Solution and
+      checked under the same policy.
+  - declaration: Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists
+    role: Necessary exact source proposition consumed by a computational definition or dependent source
+      type; not a research contribution. Completed unchanged source proof is exported by Solution and
+      checked under the same policy.
+  - declaration: Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent
+    role: Necessary exact source proposition consumed by a computational definition or dependent source
+      type; not a research contribution. Completed unchanged source proof is exported by Solution and
+      checked under the same policy.
+  - declaration: Chapter05.Quadratic.curvature._proof_2
+    role: Necessary completed standard closed source proof; exact source proposition/full Solution proof
+      axioms and genuine kernels, no research credit.
+  - declaration: Chapter05.Quadratic.curvature._proof_3
+    role: Necessary completed standard closed source proof; exact source proposition/full Solution proof
+      axioms and genuine kernels, no research credit.
+  - declaration: Chapter02.PSCData.fiberRows._proof_1
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+  - declaration: Chapter02.PSCData.fiberRows._proof_2
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+  - declaration: Chapter02.PSCAnchor.normalW._proof_1
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+  - declaration: Chapter02.PSCAnchor.normalW._proof_2
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+  - declaration: Chapter05.PSQC.Mixed.pointW._proof_1
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+  - declaration: Chapter05.PSQC.Mixed.couplingLinear._proof_1
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+  - declaration: Chapter05.Quadratic.curvature._proof_1
+    role: Completed exact source compiler proof; full proposition and genuine kernels/axioms mandatory,
+      no research credit.
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Codex
+    tool_setup: Byte-identical accepted source closure and literal definition/statement extraction. Every
+      actual check must use the controlled bounded runner.
+    prompting_notes: Preserve exact hypotheses, quantifiers, original-coordinate model, histories, initialization
+      and availability policies; no circular oracle premise or weakened source type.
+    cost:
+      spend_usd: unknown; native model/counters/inclusion and attributable billing unavailable
+      wall_time: not attributed
+      hardware: Local Linux12GiB/no-swap/two-CPU limit; pinned upstream cache shared read-only, candidate
+        project modules compiled.
+  notes: No new theorem credit. Native helper token counters, observed runtime identity, billing and parent
+    inclusion/overlap unavailable. Only coordinator writes ledger. Subsequent coordinator actual local
+    checks and bounded independent review are bound in VERIFICATION.json. Historical static preparation
+    method entries retain their original scope; native model/helper tokens, inclusion/overlap, estimated
+    cost and billing remain unknown.
+fidelity:
+  divergences: Every Context, seed/fiber/restoration/scale/CQ/history/selector/attainment condition is
+    retained. Feasible events contribute selected PSC objective rows; restoration contributes OA constraints
+    only; the seed persists. Main-decision bounds do not bound all pooled fixed solves. No old all-OA
+    execution theorem is silently applied to a different master, and source six-method suite, initial-PSC
+    variants, numerical tolerances, vertex/grid recipes and historical experiments remain outside scope.
+  comparison_boundary: Exact complete source theorem types and full computational definition bodies. No
+    definition exemption, checker disabling or source-theorem weakening.
+  source_generated_numeral_fidelity: The completed explicit source safeScale._proof_1 Nat.AtLeastTwo witness
+    and source OfNat term preserve the exact computational elaboration; it is not selected as a theorem
+    body exemption or credited as research. All original source hypotheses, computational formula/branches
+    and Solution are unchanged.
+  completed_closed_source_proof_fidelity: Complete actual source type/lambda spellings and inline literal
+    instance syntax for all six actual mismatching parents; every actual source proof name/proposition
+    is explicit and completed, including previously reused names with different propositions. No proof
+    normalizer or computational exemption.
+  nonvacuity_evidence: The copied Chapter05PSQCMixedControlData.lean and Chapter05PSQCMixedControls.lean
+    contain the concrete mixed context, selected PSC source entry and positive-scale row, restoration
+    and feasible events, fractional initialization, and an execution that returns a stored exact optimum
+    after three decisions. Chapter05PSQCControlData.lean supplies scalar quadratic support used by these
+    controls. These finite controls retain their stated scopes; they do not cover every admissible selector
+    or authenticate historical solver computations.
+  hosted_workflow_stage: Pinned workflow configuration retained; no hosted preflight execution has been
+    performed.
+review:
+  status: agent-reviewed
+  notes: Independent bounded package/interface review ACCEPT_MATHEMATICAL_SCOPE_WITH_MANDATORY_DOCUMENTARY_CORRECTIONS,
+    no mathematical or mechanical mandatory finding. Actual local build, all selected transitive axioms
+    and genuine sandboxed Comparator with Lean/NanoDa/con-ron passed; consult VERIFICATION.json for exact
+    receipts, scope, warnings, cache/resource/trust/usage and external-stage limits. Documentary successor
+    closure is separately recorded by the coordinator. Requested Astra/high is not observed runtime identity.
+    No human peer review or Palomar service verdict is claimed.
+alignment:
+  namespace: Chapter05 with exact Chapter02/Chapter03 foundation dependencies
+  statements:
+  - source: Chapter05.PSQC.Mixed.Exec.source_initialized_return
+    lean: Chapter05.PSQC.Mixed.Exec.palomar_source_initialized_return
+    module: Solution
+    source_file: lean-modern/Chapter05PSQCMixedReturn.lean
+    source_start_line: 321
+    signature_sha256: 600cc4da5d9fb54168b665cd3b1d8d5db05dba9d98ad1c93b43cc19464730e2b
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: Chapter05.PSQC.Mixed.Exec.source_selector_finite_return
+    lean: Chapter05.PSQC.Mixed.Exec.palomar_source_selector_finite_return
+    module: Solution
+    source_file: lean-modern/Chapter05PSQCMixedReturn.lean
+    source_start_line: 285
+    signature_sha256: bc5354415232d993e0c1ad75fd264705b4593383cc337d18f61a106a62f4c531
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: Chapter05.PSQC.Mixed.Exec.source_selector_integer_bound
+    lean: Chapter05.PSQC.Mixed.Exec.palomar_source_selector_integer_bound
+    module: Solution
+    source_file: lean-modern/Chapter05PSQCMixedReturn.lean
+    source_start_line: 336
+    signature_sha256: f21b740cb700992cf77729da17b1bcf5494f538104445623bc47c224911f8e16
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: Chapter05.PSQC.Mixed.Exec.initialization_exists
+    lean: Chapter05.PSQC.Mixed.Exec.palomar_initialization_exists
+    module: Solution
+    source_file: lean-modern/Chapter05PSQCMixedReturn.lean
+    source_start_line: 296
+    signature_sha256: db4893bb2c5b9636a05b1302fb9172e9b029bcf7937520227270445f8100b028
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: Chapter05.PSQC.Mixed.Exec.reachable_total_chain_bound
+    lean: Chapter05.PSQC.Mixed.Exec.palomar_reachable_total_chain_bound
+    module: Solution
+    source_file: lean-modern/Chapter05PSQCMixedReturn.lean
+    source_start_line: 98
+    signature_sha256: 4ea476eac6e870efe26da629e31caa3df21161cc3941ab79ce9bc64bf12c0d30
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: Chapter05.PSQC.Mixed.Exec.stored_zero_exact
+    lean: Chapter05.PSQC.Mixed.Exec.palomar_stored_zero_exact
+    module: Solution
+    source_file: lean-modern/Chapter05PSQCMixedReturn.lean
+    source_start_line: 293
+    signature_sha256: eea3a1d2379552258a878afe9468012d5ab194e2e8d5470fb96e2a14171c3eee
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+acknowledgements: Cited/joint source researchers, Lean/Mathlib contributors, and AI-assisted formal development.
+  Bibliographic authorship and formalization responsibility are distinct; no other source-author endorsement
+  is claimed.

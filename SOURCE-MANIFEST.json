@@ -1,0 +1,2721 @@
+{
+  "status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "family": "C5-RETURN / mixed execution",
+  "source_modules": [
+    {
+      "module": "Chapter02",
+      "file": "Chapter02.lean",
+      "source": "lean-modern/Chapter02.lean",
+      "sha256": "3019ef1caad4ab531143bd937fae56812bb9959a658bbe7368b5d5c761cc08af"
+    },
+    {
+      "module": "Chapter02Model",
+      "file": "Chapter02Model.lean",
+      "source": "lean-modern/Chapter02Model.lean",
+      "sha256": "01043a5cc7eb7291f008533cf2c8276773368541a7a15ef83756f50fc6f3a535"
+    },
+    {
+      "module": "Chapter02ESH",
+      "file": "Chapter02ESH.lean",
+      "source": "lean-modern/Chapter02ESH.lean",
+      "sha256": "bbbeafd872d2a35ecb517442ba88525333027cded0a95b5e2dc64e7cd0d251b1"
+    },
+    {
+      "module": "Chapter02Epigraph",
+      "file": "Chapter02Epigraph.lean",
+      "source": "lean-modern/Chapter02Epigraph.lean",
+      "sha256": "000cf084cf20d689b89f8a14c2a58e495bf04390b7093b58d378861f88395c61"
+    },
+    {
+      "module": "Chapter02Restoration",
+      "file": "Chapter02Restoration.lean",
+      "source": "lean-modern/Chapter02Restoration.lean",
+      "sha256": "81cd49047bfa2792e3c15858baa72a653e6caa1456b9e84f93cc38d1257a97b2"
+    },
+    {
+      "module": "Chapter02KKTCuts",
+      "file": "Chapter02KKTCuts.lean",
+      "source": "lean-modern/Chapter02KKTCuts.lean",
+      "sha256": "776aa79ceeb5043ab19fb0da4f1e2a1fdfd7b26776239e84b5d407f426a60469"
+    },
+    {
+      "module": "Chapter02Slater",
+      "file": "Chapter02Slater.lean",
+      "source": "lean-modern/Chapter02Slater.lean",
+      "sha256": "b922ec79cb369afb10a9ddcb7bd92041ae6b89690b74166106007b00e1cfbf69"
+    },
+    {
+      "module": "Chapter02FiniteCone",
+      "file": "Chapter02FiniteCone.lean",
+      "source": "lean-modern/Chapter02FiniteCone.lean",
+      "sha256": "aacd4c68aa75135a62e607a9e29f71812beb7d19a4f118955d0fbb58dfdf51e5"
+    },
+    {
+      "module": "Chapter02PolyhedralNormal",
+      "file": "Chapter02PolyhedralNormal.lean",
+      "source": "lean-modern/Chapter02PolyhedralNormal.lean",
+      "sha256": "750bd1202fb1e15feae39d7f7e463c9e5958208ecc09405bef93c6c4abe3e96d"
+    },
+    {
+      "module": "Chapter02MultiplierExistence",
+      "file": "Chapter02MultiplierExistence.lean",
+      "source": "lean-modern/Chapter02MultiplierExistence.lean",
+      "sha256": "837e5c82c134d5ceb20555509e292800c2093761c08d03db1f5183f5b87cb309"
+    },
+    {
+      "module": "Chapter02WeightedRestoration",
+      "file": "Chapter02WeightedRestoration.lean",
+      "source": "lean-modern/Chapter02WeightedRestoration.lean",
+      "sha256": "18873e7c98fc3c8ef1c0b3861a22500167eabf0e9daf8e0e83bbd398ec07a6b5"
+    },
+    {
+      "module": "Chapter02PSCModel",
+      "file": "Chapter02PSCModel.lean",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "sha256": "f69cc4102e7737d49af625b044f40ba9310ded69a6f1471052f12f6bd645b9fa"
+    },
+    {
+      "module": "Chapter02PSCOrder",
+      "file": "Chapter02PSCOrder.lean",
+      "source": "lean-modern/Chapter02PSCOrder.lean",
+      "sha256": "cacc8740081543c3883329cecc37c6840249828e64517a3700af811e1ddc73c4"
+    },
+    {
+      "module": "Chapter02PSCExamples",
+      "file": "Chapter02PSCExamples.lean",
+      "source": "lean-modern/Chapter02PSCExamples.lean",
+      "sha256": "a088cdc0eecf380f8dfa1065c8cd7c063ea696db0ab10f3eab719000a9c43687"
+    },
+    {
+      "module": "Chapter05",
+      "file": "Chapter05.lean",
+      "source": "lean-modern/Chapter05.lean",
+      "sha256": "28d89d36da70231a2ae011646a221392b6ee1b420515c8967a8951010f1a9919"
+    },
+    {
+      "module": "Chapter05QuadraticAnalytic",
+      "file": "Chapter05QuadraticAnalytic.lean",
+      "source": "lean-modern/Chapter05QuadraticAnalytic.lean",
+      "sha256": "f84d2cb73536b750d23f3969b3bff950ed0c1515586ca534566744780d55f5a9"
+    },
+    {
+      "module": "Chapter05QuadraticScale",
+      "file": "Chapter05QuadraticScale.lean",
+      "source": "lean-modern/Chapter05QuadraticScale.lean",
+      "sha256": "f86bf9075efc68b4f6b0c5826d98b2cdb09ab9327e7138cfd626d47dce4dbb0c"
+    },
+    {
+      "module": "Chapter05PSQCControlData",
+      "file": "Chapter05PSQCControlData.lean",
+      "source": "lean-modern/Chapter05PSQCControlData.lean",
+      "sha256": "5cf025687208b70f5dbf3cc57215f8707d05265d714ed477124e3eb680179fec"
+    },
+    {
+      "module": "Chapter05PSQCAnalytic",
+      "file": "Chapter05PSQCAnalytic.lean",
+      "source": "lean-modern/Chapter05PSQCAnalytic.lean",
+      "sha256": "06c07fd05bf264b2a95d703c744712cb877866a9860a2cebfe121155187c4d34"
+    },
+    {
+      "module": "Chapter05PSQCRows",
+      "file": "Chapter05PSQCRows.lean",
+      "source": "lean-modern/Chapter05PSQCRows.lean",
+      "sha256": "721a757d7d85be8300f158e0ac1a5a2134e8de4a64f2e02fd027c37a39b2f985"
+    },
+    {
+      "module": "Chapter02PSCEnvelope",
+      "file": "Chapter02PSCEnvelope.lean",
+      "source": "lean-modern/Chapter02PSCEnvelope.lean",
+      "sha256": "f4920c19a72904c123b79af0130b9174a355f07c4b66e7cd81b365791344e763"
+    },
+    {
+      "module": "Chapter02PSCAttainment",
+      "file": "Chapter02PSCAttainment.lean",
+      "source": "lean-modern/Chapter02PSCAttainment.lean",
+      "sha256": "01303176dbdac2dcba1628865de1e05059f61142d70ab3a8ddb4336d037be1b1"
+    },
+    {
+      "module": "Chapter05PSQCGeometry",
+      "file": "Chapter05PSQCGeometry.lean",
+      "source": "lean-modern/Chapter05PSQCGeometry.lean",
+      "sha256": "2775b64c689b5ccc317297805cb03c653029ee6878533319ba7af1c4b71a2d26"
+    },
+    {
+      "module": "Chapter05PSQCMaster",
+      "file": "Chapter05PSQCMaster.lean",
+      "source": "lean-modern/Chapter05PSQCMaster.lean",
+      "sha256": "4a20bd43b7ddebee31d0f9edcd23752ebfb45eb0d7b827ee64c4120b9137751c"
+    },
+    {
+      "module": "Chapter02PSCKKT",
+      "file": "Chapter02PSCKKT.lean",
+      "source": "lean-modern/Chapter02PSCKKT.lean",
+      "sha256": "a6efdde13167fad0c227804c7eab7822a8f8c0351678dcae05f7a81843c7ae62"
+    },
+    {
+      "module": "Chapter02PSCSource",
+      "file": "Chapter02PSCSource.lean",
+      "source": "lean-modern/Chapter02PSCSource.lean",
+      "sha256": "b02aab74ddee36b43b650587251d86c25a781f8077d6e989ed9cce60eec02816"
+    },
+    {
+      "module": "Chapter05PSQCSource",
+      "file": "Chapter05PSQCSource.lean",
+      "source": "lean-modern/Chapter05PSQCSource.lean",
+      "sha256": "6345ca3fa66bb03e3b04135d65f31fde5fcc3ca29a44f31229b41862fca9963e"
+    },
+    {
+      "module": "Chapter05QuadraticMaster",
+      "file": "Chapter05QuadraticMaster.lean",
+      "source": "lean-modern/Chapter05QuadraticMaster.lean",
+      "sha256": "234a69ad046b146ede60faa0cfdd0bd9ddc5bc6275accc1cf865994766356695"
+    },
+    {
+      "module": "Chapter06",
+      "file": "Chapter06.lean",
+      "source": "lean-modern/Chapter06.lean",
+      "sha256": "122ae13acb2cbed00636659cda23e01328d5ae6b16d7f63d96d509a4e354fb06"
+    },
+    {
+      "module": "Chapter03OAKKTSource",
+      "file": "Chapter03OAKKTSource.lean",
+      "source": "lean-modern/Chapter03OAKKTSource.lean",
+      "sha256": "6522ce5f941d412672da612bfa4825b786cd389c21c1256c50a98345b53c294e"
+    },
+    {
+      "module": "Chapter05QOAModel",
+      "file": "Chapter05QOAModel.lean",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "sha256": "e1d2fb1985b403c84da4ed7b5ddf04d515e758cef669236b8e7a9dd7c86f064d"
+    },
+    {
+      "module": "Chapter05QOAAvailability",
+      "file": "Chapter05QOAAvailability.lean",
+      "source": "lean-modern/Chapter05QOAAvailability.lean",
+      "sha256": "94d5adb6b533f184d6653432167bef9f593025cf692b03508fe94d536e24d4fd"
+    },
+    {
+      "module": "Chapter05PSQCMixedModel",
+      "file": "Chapter05PSQCMixedModel.lean",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "sha256": "c4d1c7226ae81fbb62bed207fff6a1ce68744d86c01a13115ca84f2a7bb32d4c"
+    },
+    {
+      "module": "Chapter05PSQCMixedControlData",
+      "file": "Chapter05PSQCMixedControlData.lean",
+      "source": "lean-modern/Chapter05PSQCMixedControlData.lean",
+      "sha256": "fccb7ec404c65d01280e7ccb29db6caf3012c7bbf9917cb16b55265b6bc33600"
+    },
+    {
+      "module": "Chapter05QOAFiber",
+      "file": "Chapter05QOAFiber.lean",
+      "source": "lean-modern/Chapter05QOAFiber.lean",
+      "sha256": "425d4cf801f03c01b3ba434367e2f89b62ed90489ecb7e47e73c3ed64c60abab"
+    },
+    {
+      "module": "Chapter03OAKKT",
+      "file": "Chapter03OAKKT.lean",
+      "source": "lean-modern/Chapter03OAKKT.lean",
+      "sha256": "e20cc3da304a6c3de67e9b8f07f0c504fdee04ca6a9a23f786a95f4a9a419995"
+    },
+    {
+      "module": "Chapter03OAKKTMaps",
+      "file": "Chapter03OAKKTMaps.lean",
+      "source": "lean-modern/Chapter03OAKKTMaps.lean",
+      "sha256": "6019958824515d515acf1f977aca0b0ba5f7a088dbe667f6279073ca0962848b"
+    },
+    {
+      "module": "Chapter03OAExecModel",
+      "file": "Chapter03OAExecModel.lean",
+      "source": "lean-modern/Chapter03OAExecModel.lean",
+      "sha256": "39f51e88baf91571861491d201e7bc57249cec1ccefac5408ca396c00adca74c"
+    },
+    {
+      "module": "Chapter03OAExecHistory",
+      "file": "Chapter03OAExecHistory.lean",
+      "source": "lean-modern/Chapter03OAExecHistory.lean",
+      "sha256": "1ad7df616509de21c6c0b38ea17c41d4ae4f93fc30febb9b81c43001ed058231"
+    },
+    {
+      "module": "Chapter03OAExecKKT",
+      "file": "Chapter03OAExecKKT.lean",
+      "source": "lean-modern/Chapter03OAExecKKT.lean",
+      "sha256": "6c257391a60cfa59fe74f918b184d88515c3e7d35f86b3c9f64a2a9de7ca1147"
+    },
+    {
+      "module": "Chapter03OAExecState",
+      "file": "Chapter03OAExecState.lean",
+      "source": "lean-modern/Chapter03OAExecState.lean",
+      "sha256": "87242aea6786cdf6977496d9548f6c4b8b9d5dc0b2b101f007ceabc823188765"
+    },
+    {
+      "module": "Chapter05QOAState",
+      "file": "Chapter05QOAState.lean",
+      "source": "lean-modern/Chapter05QOAState.lean",
+      "sha256": "a2ef379621a404966a842e1c03e5e93e208cb70bd3aa814c8c69918c2df46fc9"
+    },
+    {
+      "module": "Chapter05QOAReturn",
+      "file": "Chapter05QOAReturn.lean",
+      "source": "lean-modern/Chapter05QOAReturn.lean",
+      "sha256": "8079970877621615d02874cd728f2df9fd2b20912d4dd316c73173368b73f661"
+    },
+    {
+      "module": "Chapter05PSQCMixedState",
+      "file": "Chapter05PSQCMixedState.lean",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "sha256": "0982f77097eb1e96ebc8847357051ec4f33406c8e3a122d62ad4d2662d7d9ccb"
+    },
+    {
+      "module": "Chapter05PSQCMixedMaster",
+      "file": "Chapter05PSQCMixedMaster.lean",
+      "source": "lean-modern/Chapter05PSQCMixedMaster.lean",
+      "sha256": "941a9b55dc40e3c1d65c448263168fd75ae5a29daeee58d077ea6a25060a25c4"
+    },
+    {
+      "module": "Chapter05PSQCMixedReturn",
+      "file": "Chapter05PSQCMixedReturn.lean",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "sha256": "9fe2b0624f319555d05075f7d1fb1a45e6a6ac50557da8dc2cf350d628705a84"
+    },
+    {
+      "module": "Chapter05PSQCMixedControls",
+      "file": "Chapter05PSQCMixedControls.lean",
+      "source": "lean-modern/Chapter05PSQCMixedControls.lean",
+      "sha256": "fb6d70a1bb3d5e12c05c735bf7c07b7207d17729fd55e919501b371b39798c7a"
+    }
+  ],
+  "independent_statement_definitions": [
+    {
+      "declaration": "Chapter02.RealVector",
+      "kind": "abbrev",
+      "source": "lean-modern/Chapter02.lean",
+      "source_start_line": 22,
+      "slice_sha256": "735de4fc75e26ecc32be85a050bc9e2a875fe7e89bc945ec1bb9bdae6c2c5b0d"
+    },
+    {
+      "declaration": "Chapter02.IntVector",
+      "kind": "abbrev",
+      "source": "lean-modern/Chapter02.lean",
+      "source_start_line": 23,
+      "slice_sha256": "14ee6fc1d1447b4374d9ffc19c21408eb4d76a3d581b3ccbf133a69d60dd80cd"
+    },
+    {
+      "declaration": "Chapter02.IsMinimizer",
+      "kind": "def",
+      "source": "lean-modern/Chapter02.lean",
+      "source_start_line": 76,
+      "slice_sha256": "f4fbc9478d616732534281c1d9b8869ad9fbab06940f2d03bb3121f5c1ad6ef7"
+    },
+    {
+      "declaration": "Chapter02.Point",
+      "kind": "abbrev",
+      "source": "lean-modern/Chapter02Model.lean",
+      "source_start_line": 18,
+      "slice_sha256": "9fcde16f30c880b23018db11badbdf03cd0512b79f790573817896ed73642337"
+    },
+    {
+      "declaration": "Chapter02.LinearForm",
+      "kind": "def",
+      "source": "lean-modern/Chapter02Model.lean",
+      "source_start_line": 30,
+      "slice_sha256": "af857882842c2f28d9e2ba760161d1f183862e8684bc08a5f21ee010d9f4bab2"
+    },
+    {
+      "declaration": "Chapter02.affinePolyhedron",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PolyhedralNormal.lean",
+      "source_start_line": 18,
+      "slice_sha256": "58dfb836ee5a022ddf03f674a9b15c2b18e5625619ccc4a69ec385dc9bdc50d9"
+    },
+    {
+      "declaration": "Chapter02.weightedX",
+      "kind": "def",
+      "source": "lean-modern/Chapter02WeightedRestoration.lean",
+      "source_start_line": 80,
+      "slice_sha256": "942f6cd42f9b5a4e2fb43d2fd6fa088060f433c1519d9f51dc6d1a8518ad6226"
+    },
+    {
+      "declaration": "Chapter02.weightedV",
+      "kind": "def",
+      "source": "lean-modern/Chapter02WeightedRestoration.lean",
+      "source_start_line": 83,
+      "slice_sha256": "30b1f58a67235192e51997c52936f3fa165116a6f8169412313935d3dca2c17a"
+    },
+    {
+      "declaration": "Chapter02.weightedInsert",
+      "kind": "def",
+      "source": "lean-modern/Chapter02WeightedRestoration.lean",
+      "source_start_line": 86,
+      "slice_sha256": "f6ce24f0d3bbf214038ffd9ef5b556a8b770961d7f1bf4298d2512591c0da40f"
+    },
+    {
+      "declaration": "Chapter02.weightedLiftRows",
+      "kind": "def",
+      "source": "lean-modern/Chapter02WeightedRestoration.lean",
+      "source_start_line": 101,
+      "slice_sha256": "c00cc63e855a81da2097bdd733883200d1add92142558b6c7d001a46f40c5780"
+    },
+    {
+      "declaration": "Chapter02.weightedLiftObjective",
+      "kind": "def",
+      "source": "lean-modern/Chapter02WeightedRestoration.lean",
+      "source_start_line": 107,
+      "slice_sha256": "2e1a51edefa09ea003a5365e7fa1f739ce2741bc765d7a8e8f617f2c4ae6cacf"
+    },
+    {
+      "declaration": "Chapter02.PSCData",
+      "kind": "structure",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 18,
+      "slice_sha256": "5fe173b788c5cd4be9428a05ccab7211449750a36232efec4a14dd4c5a0083d4"
+    },
+    {
+      "declaration": "Chapter02.PSCData.W",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 39,
+      "slice_sha256": "846ec5b31bb23cbeb822bf4dab3fec1e4979598f0e9bcbbf729d9af74d5b5310"
+    },
+    {
+      "declaration": "Chapter02.PSCData.V",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 42,
+      "slice_sha256": "2b603937b32be41b6f175dd12aae682ac1a430cb3fc8451cfd83de2a521f4d51"
+    },
+    {
+      "declaration": "Chapter02.PSCData.objective",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 45,
+      "slice_sha256": "a84ba637ed2f6d5227341f245984fa133c91bb3f542c4591831ac42f6f887186"
+    },
+    {
+      "declaration": "Chapter02.PSCData.nonlinear",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 49,
+      "slice_sha256": "866e738e5c1bda9802ffd16fe18adcda740ea47ef2bab34bf2f2811acd522039"
+    },
+    {
+      "declaration": "Chapter02.PSCData.coupling",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 53,
+      "slice_sha256": "6631d4dd9ca625c0084f2042a47d9a50c0bb29507f2141afbd15aa0688bae25d"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberRows",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 65,
+      "slice_sha256": "d6bcf7d1b8ac06d4dd43813be21fcf8f603abf4dd7ac3e839ffb327c63cba853"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberBounds",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 71,
+      "slice_sha256": "4bf4fda43bcdcfaa2ff8636cd6a999c06fb8945309e716fc1c52291517ebe452"
+    },
+    {
+      "declaration": "Chapter02.PSCData.affineFiber",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 75,
+      "slice_sha256": "6e8b28843ae0385e563aaf4b3288ddbe541ee45a3e4cc50f8ab0bbb653d92003"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberObjective",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 78,
+      "slice_sha256": "fbd9ddde17b519cb3d585894731189a89ebd6c70512158fd7456f4175cbe4e2d"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberNonlinear",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 81,
+      "slice_sha256": "6bb220218c988c987d63de4efd8bb2735b2f15ade64e31406e21437684b63891"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberFeasible",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 85,
+      "slice_sha256": "0a1f4dfb7e84556717140010efb2d42ba0f4f28939a509216058f08528bc1b1d"
+    },
+    {
+      "declaration": "Chapter02.PSCAnchor",
+      "kind": "structure",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 161,
+      "slice_sha256": "951fab1f99b9a57faa4920b271a093b89953d7ee55eb6f74acd882bb99975c22"
+    },
+    {
+      "declaration": "Chapter02.PSCAnchor.normalW",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 172,
+      "slice_sha256": "f1e0de6a73cfffd4173d313a179c72cdf34f6ea46fec0a0baf42a089cc174e6e"
+    },
+    {
+      "declaration": "Chapter02.PSCAnchor.normalV",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 175,
+      "slice_sha256": "edae87207755e1ef618b07150ff089b2537446799d60ee75029dd7901fac7425"
+    },
+    {
+      "declaration": "Chapter02.PSCKKT",
+      "kind": "structure",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 178,
+      "slice_sha256": "b9c46cb6cd720233d729085566860fd7c0d46a714c5c63f96853dae1ea619b79"
+    },
+    {
+      "declaration": "Chapter02.PSCEntry",
+      "kind": "structure",
+      "source": "lean-modern/Chapter02PSCModel.lean",
+      "source_start_line": 229,
+      "slice_sha256": "589d42191aa52d5dfb2dad7fe3fbb34300ab32953046741d5e30157c0b3417be"
+    },
+    {
+      "declaration": "Chapter02.pscRow",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCOrder.lean",
+      "source_start_line": 26,
+      "slice_sha256": "7a62cf72a97a3da3ca6fcc3139fa90812170bccd3c01a3c88a8161cca4796be3"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.tangent",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QuadraticAnalytic.lean",
+      "source_start_line": 22,
+      "slice_sha256": "10364549482899e0efa4a8800a7efa5761469983bb15dd107e93de09c94654e9"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.curvature",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QuadraticAnalytic.lean",
+      "source_start_line": 23,
+      "slice_sha256": "525802dc218bdfa5c7d46f0f6ce578d3c726ce75146e2811ab490accf63568ac"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.cut",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QuadraticAnalytic.lean",
+      "source_start_line": 25,
+      "slice_sha256": "f1977b642dfb26505a52ca80f750b6479cad2961a9df5a65c90e93c83a590d73"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.positiveCurvatureDomain",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QuadraticScale.lean",
+      "source_start_line": 19,
+      "slice_sha256": "2f36ac2e043368279b8f09e4bd1d7534519b3722e98f867cdb1e84d9eb995567"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.ratioSet",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QuadraticScale.lean",
+      "source_start_line": 22,
+      "slice_sha256": "b8592fc6d2e6f5653a311919c1a7d2de580c648525887be9da840b0a8dd18bad"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.safeScale",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QuadraticScale.lean",
+      "source_start_line": 26,
+      "slice_sha256": "e7435182f41ce88def39859d37439ae17de27b8be97d6a03aa1ee46af6d046ef"
+    },
+    {
+      "declaration": "Chapter05.PSQC.lagrangian",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCAnalytic.lean",
+      "source_start_line": 19,
+      "slice_sha256": "f1a448175e700ad488929fa6e9cd3afd027d740cd8b3132bbbd2d53fcee7cbb7"
+    },
+    {
+      "declaration": "Chapter05.PSQC.psqcRow",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCAnalytic.lean",
+      "source_start_line": 30,
+      "slice_sha256": "c476cb4b089a1c9f4dc5183e2d247ad514a15160fae8eaad535f169f7143ce31"
+    },
+    {
+      "declaration": "Chapter05.PSQC.fullCut",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCAnalytic.lean",
+      "source_start_line": 34,
+      "slice_sha256": "476641aeb33278c83f457ae9973d583019483128596042e75a876b787c4e3b12"
+    },
+    {
+      "declaration": "Chapter02.pscEnvelopeRows",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCEnvelope.lean",
+      "source_start_line": 22,
+      "slice_sha256": "ef608dd60c7687d6b10895e2db05f65b536ce8536e7ce697863962fceaf9380e"
+    },
+    {
+      "declaration": "Chapter02.pscEnvelopeEpigraph",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCEnvelope.lean",
+      "source_start_line": 32,
+      "slice_sha256": "c89480b327222ea61288ef0fe951e481bccc262d8aa31ccf5a48bc3bf7b9e7e5"
+    },
+    {
+      "declaration": "Chapter02.psc_entry_exists_of_minimum",
+      "kind": "support",
+      "source": "lean-modern/Chapter02PSCKKT.lean",
+      "source_start_line": 283,
+      "slice_sha256": "40005f63164ca3c4f2ba9494bdb712ff4d1063285f33945fec04a053001ede36"
+    },
+    {
+      "declaration": "Chapter02.PSCSourceAnchor",
+      "kind": "structure",
+      "source": "lean-modern/Chapter02PSCSource.lean",
+      "source_start_line": 21,
+      "slice_sha256": "248c7d541cc872d88100ed11127cc1b4856c4c83ce8c5faa8f881950b80df2a8"
+    },
+    {
+      "declaration": "Chapter02.pscSelectSourceEntry",
+      "kind": "def",
+      "source": "lean-modern/Chapter02PSCSource.lean",
+      "source_start_line": 41,
+      "slice_sha256": "f7363d785cca7cd05bc100ee63fca33a6ad9fd073b3ef679c41c43b8f0712f73"
+    },
+    {
+      "declaration": "Chapter05.PSQC.r_onV",
+      "kind": "support",
+      "source": "lean-modern/Chapter05PSQCSource.lean",
+      "source_start_line": 28,
+      "slice_sha256": "b783d018e605634c7906ac49fcaab5b41ec4aeb8ef10e06adf0eb8fef3447181"
+    },
+    {
+      "declaration": "Chapter05.PSQC.t_onV",
+      "kind": "support",
+      "source": "lean-modern/Chapter05PSQCSource.lean",
+      "source_start_line": 31,
+      "slice_sha256": "1a7424ade76c9c66f95b581e5b587e87f5850d138dc80b623fc0b0d31eebb706"
+    },
+    {
+      "declaration": "Chapter05.PSQC.sourceEntry",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCSource.lean",
+      "source_start_line": 35,
+      "slice_sha256": "85f056c34e1ceb7d7ef6b5ba94b6702dc9cfce4bca5693cec6557d948be0faaa"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.MasterData",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05QuadraticMaster.lean",
+      "source_start_line": 18,
+      "slice_sha256": "6a5fa8b8389e3af4c5989902a3c4b2d99bac7131d94220251edac63ecfcbb0f6"
+    },
+    {
+      "declaration": "Chapter03.OAKKT.intCast",
+      "kind": "def",
+      "source": "lean-modern/Chapter03OAKKTSource.lean",
+      "source_start_line": 18,
+      "slice_sha256": "c382a50cc01dfc9561c343bc3a6d3089c6132cb07c54ccb5ddf0c8c52aa67e89"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 19,
+      "slice_sha256": "0bd3533dd45b869354ba1599ab0cae1d2f3371f438befc6fca4bab627bf3b6cc"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.affineFiber",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 29,
+      "slice_sha256": "d94906483148dc6607d3b9edcac80413568c9807c12e16963a4965ed0cc9e9c3"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.hardFiber",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 32,
+      "slice_sha256": "c4e1969886e3447160ed6015bc52877111a33de92972570ff4233677bb86706b"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.fiberObjective",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 35,
+      "slice_sha256": "7bdf1d48bdab8c511743b6c2e3d799dc6c3b9a31fd2ddcfb27b91e53d94fa510"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.soft",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 38,
+      "slice_sha256": "307dff5d3d8081c1a45ba575d5efdebaa1bf93cae39ab57c08c93787ef937f1f"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.feasibleFiber",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 41,
+      "slice_sha256": "65bdc73a95cc4e1d7c484d7264e6cbddebadc1a1e20d9852d3666879026f3ee7"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.base",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 44,
+      "slice_sha256": "c25161ef0a95688575cf281baeb6520ab645a94d3603afe7ae7e8fa515e0cbbe"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.original",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 47,
+      "slice_sha256": "73f67d80f77d83e1d3c39fbb0faabc7601d59ea2981b4eeb1622f8b673273648"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.relaxation",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 50,
+      "slice_sha256": "e4909c34333e2d39ee3b05d2b9abad40b5328d8a551c8207a4822b039b5763a3"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.activeY",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 54,
+      "slice_sha256": "ba6f5301edfd5b096051b32de08e43b30e554271fc59c42ca2a85900d88ced24"
+    },
+    {
+      "declaration": "Chapter05.QOA.Token",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 74,
+      "slice_sha256": "5b31e5f6020b42c6da02959dbea88e87363bcf4b3b0c384d574fff1ba05299bf"
+    },
+    {
+      "declaration": "Chapter05.QOA.Token.Safe",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 79,
+      "slice_sha256": "276ddfaa86af530ad46b1824fbc22421b87764e5f11a02d4d1c7917d9276fc58"
+    },
+    {
+      "declaration": "Chapter05.QOA.masterData",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 85,
+      "slice_sha256": "73c621b1bdab78a8f4922bb32f5253d8a39c30695f502f95f98e8237ee42fe10"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.restSet",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 154,
+      "slice_sha256": "2c0a3fcbf65fbf44f5d09f35e6c4d530eaf05e00f0ff56ce4f00bc9acf87ce55"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.restCost",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 158,
+      "slice_sha256": "46c13699b0ea57c8f8b4235757d7a3bc06fbb883d3fe1d82b8175efc97b507df"
+    },
+    {
+      "declaration": "Chapter05.QOA.Event",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 177,
+      "slice_sha256": "3314caa056466f32315a683f2168483bccfec293d5e4015b90db60cb9db41f85"
+    },
+    {
+      "declaration": "Chapter05.QOA.Event.anchor",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 185,
+      "slice_sha256": "751e0e141f894fe371419ebc7f28d04e84c845aaa57c752d6b9ce300796d0fc3"
+    },
+    {
+      "declaration": "Chapter05.QOA.Event.token",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 188,
+      "slice_sha256": "59f8783db4b5612dc9f24304d642f733fff927888f6b00c92b7038ee0e4bfc0c"
+    },
+    {
+      "declaration": "Chapter05.QOA.EventValid",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAModel.lean",
+      "source_start_line": 191,
+      "slice_sha256": "fb66e8ec1b669dc73a7d086f968389cc15d8a4dc4ea00ded476fc7cb23e54a10"
+    },
+    {
+      "declaration": "Chapter05.QOA.constraintBase",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAAvailability.lean",
+      "source_start_line": 31,
+      "slice_sha256": "50c5f77b66eda6f047f1170cb6bd06a9cce0608f8d4ec8a5d0dd3783cd78745c"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Context",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 18,
+      "slice_sha256": "c988e9623db78afa5242c6ab6861c4e921e455690e744d93a0b643f4955ec5ab"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.pointW",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 37,
+      "slice_sha256": "403400e052ec5816cb4a04bab832d711021315a16535f858d95ac391bfe1cd9d"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.couplingLinear",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 44,
+      "slice_sha256": "cea208b46afd0db986a61bc1d59a24f9130b8e83eca4282fcf29e756e646d240"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Context.qd",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 48,
+      "slice_sha256": "2263a2090a76ed07b17b5931c8d92503cbf5bf1117a4712abe3ef2fc0e7e361d"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 196,
+      "slice_sha256": "2078aa84f77a761f1b3d78617803cf5d075112f3c80945da01eec2f67d5dd13b"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent.entry",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 203,
+      "slice_sha256": "27307e5c97480b23475f34b305cd654110d2b75556431b612b21c052b1d1ffd2"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent.Valid",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 206,
+      "slice_sha256": "53762c85a0fa6db1c0704ae56efff76657bd6a6e7c75f73d7e39c28bb930d8a7"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent.toQOA",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 210,
+      "slice_sha256": "093d18990a84135d99ba47f71f2b5c428dd8b34836f7c04351991bd913497d67"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.RestorationEvent",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 230,
+      "slice_sha256": "1ac5c5de2ead9d3d24d7d64c774037aeb42186b877425f196c6e83f28dd57236"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 235,
+      "slice_sha256": "97f943770f9827c9dbe4c6b733950c4ba154c60374e435e977690083ab1061eb"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.toQOA",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 239,
+      "slice_sha256": "93ad881d7a8cfc1b9854133edc422d1291d376559c44188049a2148cfffc152e"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.target",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 243,
+      "slice_sha256": "be13dc5d5223be23c810d83a75f051916d16bf0dc5b983b0209d683ec8d6a4ba"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.anchor",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 244,
+      "slice_sha256": "f786007a04650e4a50a216682252175736ca126419cf29f821890181e43639ea"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.EventValid",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 246,
+      "slice_sha256": "22b7e41a1477f7c69c0527a1438cb41517214252dd9ded6b1614d3897b654d78"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.constraintTokens",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 287,
+      "slice_sha256": "42c9b71cb8ddbd9d895dd1115c552c91989f1a8ce6041e64dfed19f7346e149e"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.objectiveRows",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 291,
+      "slice_sha256": "2d196408ce2bb21ede816e2365a847d97c0c74b0b905e5b0b8ea825e41869376"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.constraintTokens",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 295,
+      "slice_sha256": "0ebb8aaf82c84b4ad9c2c71e9084ef25e04571335a90ba727583f6ecd8dd5d18"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.objectiveRows",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 299,
+      "slice_sha256": "7c66de69f8c5d9abb430a7c2e1d40ac39c4e62aef61c2d5793d2b0546d183701"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.master",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedModel.lean",
+      "source_start_line": 303,
+      "slice_sha256": "c43e188cf37f772b82ffc2655389c22a8e96a2802b5caecf0354944a06a17ed3"
+    },
+    {
+      "declaration": "Chapter03.OAKKT.integral",
+      "kind": "def",
+      "source": "lean-modern/Chapter03OAKKTMaps.lean",
+      "source_start_line": 68,
+      "slice_sha256": "53d9bb9a8a412fb011403e45f6821b6f9297318b491fd31131df3b28d6880a99"
+    },
+    {
+      "declaration": "Chapter03.OAExec.keepBest",
+      "kind": "def",
+      "source": "lean-modern/Chapter03OAExecState.lean",
+      "source_start_line": 49,
+      "slice_sha256": "b8cc62c4756cb3ff38d85932ba82291781e3d5a8a2d8bd073822b284abbab5d9"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.State",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05QOAState.lean",
+      "source_start_line": 17,
+      "slice_sha256": "8b3ebdd2210799837e2fdcd88e45e2adcea05ee6c5d4cde1b62d58543e6e374c"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.SeedValid",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAState.lean",
+      "source_start_line": 32,
+      "slice_sha256": "a83076ba71467a711cb5d571e24e93d256ce2358fecf0b7c5e056f3f93ed1d99"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.loopOpen",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAState.lean",
+      "source_start_line": 35,
+      "slice_sha256": "00eb28342d1274034c8c62f29298e81e4a7149620f80ebf931514641a784bb59"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.nextIncumbent",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAState.lean",
+      "source_start_line": 75,
+      "slice_sha256": "be7a3f9bffc96e51f38f66f5f3c745aabf0260df2ea81ab94dc06bbd27d38cd5"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.Stop",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05QOAReturn.lean",
+      "source_start_line": 167,
+      "slice_sha256": "99ee5da2a7812b18155aa5d34ee0f8ab9dd3ea204307f899d423fea1405034bf"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.StoredCorrect",
+      "kind": "def",
+      "source": "lean-modern/Chapter05QOAReturn.lean",
+      "source_start_line": 218,
+      "slice_sha256": "f2a82b477fc4d98252fe33f2284fc9927b06d9645d8871a02c89164d7c6d6802"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.Initialization",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05QOAReturn.lean",
+      "source_start_line": 314,
+      "slice_sha256": "f13602059be57720b3796a3ac4fbf7c305a3742d428c9bbd50065dfca4f7a65e"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.State",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 17,
+      "slice_sha256": "24567207f8bbe5cadd7ff5601d0a3701dd90648d2514b636ea4e18602d9ca629"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.State.project",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 23,
+      "slice_sha256": "847d4e406280d16f6bd83b630659c0259613bf60f097397493f1e5f4264a7b25"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.initialState",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 26,
+      "slice_sha256": "8be041f6d5659b1d443c92a528194397a58e9e4045df420c683a364e2bcefb80"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.loopOpen",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 29,
+      "slice_sha256": "269ab94a1d9aa60f05554b926d0a9e3ab6b8a68c406b76389c0609cda20508d8"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 32,
+      "slice_sha256": "8d6b868af0fb3a4f4bea7305ad70630db2f3197ea4d79119fb8b31644fca4477"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch.events",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 43,
+      "slice_sha256": "3f1f8dcd16bf128a04de01cddc5f3205fb2bd429420d5949ebe4fc61057b7fce"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists",
+      "kind": "support",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 52,
+      "slice_sha256": "86a1f74434824fdc9fb752895cc3f2df72aa56e12ef50aba980df214335c126d"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 57,
+      "slice_sha256": "3d2848217c5fd5ca3746d1a9f1423dbef83771bd368a2ede893e81368f981344"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.pushEvent",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 72,
+      "slice_sha256": "48b2b2191c2216a7d42f475381c471c506f5646a1777c70685b019d2a1c62e9c"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.pushEvents",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 75,
+      "slice_sha256": "0f6ae05c51dd112e8ff83ba7fab103ee07313626a7153c6c6e54d255c5e99af4"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.advance",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 103,
+      "slice_sha256": "98a8a779c8f0c317d7d0faf5343951d489e1f82eaa79fc3ae35ae3a09c1ea5fe"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.RawStep",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 118,
+      "slice_sha256": "e98405e600f62903263841a72126edad3f631f9351dc839345dc3a57c3742526"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Reachable",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05PSQCMixedState.lean",
+      "source_start_line": 123,
+      "slice_sha256": "c2ab83ae82a93f6262491ffb519af27116cd6cc52a4faf92865157c0fac9c299"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Decision",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 150,
+      "slice_sha256": "81986fc3ee21c34910b1609ffa0f5045f2f1db600c53b4d27a7f9e6dda32afb0"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Selector",
+      "kind": "abbrev",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 169,
+      "slice_sha256": "abc8909a824d5c177d7d6658d9ad040ac394006a6c85413547a2d89c26ec3ccb"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent",
+      "kind": "support",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 175,
+      "slice_sha256": "ebcf3210e4da2b25fae322c410c7d90088b735b585b8f20c64ea9aa999f383fa"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.RunResult",
+      "kind": "structure",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 180,
+      "slice_sha256": "51566b39a960e842366b5c0b50d91a689f37a2f6639693e9155d5809fae80135"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.closedResult",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 185,
+      "slice_sha256": "e44877b03316e9851c5c77ef5f3c0c19fcb162930a794403ebc8c1022124980b"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.run",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 189,
+      "slice_sha256": "2fb586aa2f6ba27b3f35e9dee60a82f41307ecc5a3d81f712b359a670c07469e"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.StoredCorrect",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 223,
+      "slice_sha256": "2ba00b3437c3b0aece525fc2aef0530e06091fb246fb2253b09b468c000bb373"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.StopCorrect",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 227,
+      "slice_sha256": "b474b8918d4c3d241fef07d0d687d4f8e405e947001c064125793b28b6d68b92"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Answer",
+      "kind": "inductive",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 300,
+      "slice_sha256": "7ddbed125d2be61c7161c2567b714867926f72bb7eff81743e7fe4d9baca1156"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.solve",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 305,
+      "slice_sha256": "924f70ef347a908a5fa96e4f3ad868f6b8d65613695745ad66d4237b816d64c8"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.AnswerCorrect",
+      "kind": "def",
+      "source": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 313,
+      "slice_sha256": "2098814582d170bc166ee91c0f749cf4c2e441d0a87fb67187c8fba7e59cbf9a"
+    }
+  ],
+  "theorem_mappings": [
+    {
+      "source": "Chapter05.PSQC.Mixed.Exec.source_initialized_return",
+      "lean": "Chapter05.PSQC.Mixed.Exec.palomar_source_initialized_return",
+      "module": "Solution",
+      "source_file": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 321,
+      "signature_sha256": "600cc4da5d9fb54168b665cd3b1d8d5db05dba9d98ad1c93b43cc19464730e2b",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias"
+    },
+    {
+      "source": "Chapter05.PSQC.Mixed.Exec.source_selector_finite_return",
+      "lean": "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_finite_return",
+      "module": "Solution",
+      "source_file": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 285,
+      "signature_sha256": "bc5354415232d993e0c1ad75fd264705b4593383cc337d18f61a106a62f4c531",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias"
+    },
+    {
+      "source": "Chapter05.PSQC.Mixed.Exec.source_selector_integer_bound",
+      "lean": "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_integer_bound",
+      "module": "Solution",
+      "source_file": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 336,
+      "signature_sha256": "f21b740cb700992cf77729da17b1bcf5494f538104445623bc47c224911f8e16",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias"
+    },
+    {
+      "source": "Chapter05.PSQC.Mixed.Exec.initialization_exists",
+      "lean": "Chapter05.PSQC.Mixed.Exec.palomar_initialization_exists",
+      "module": "Solution",
+      "source_file": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 296,
+      "signature_sha256": "db4893bb2c5b9636a05b1302fb9172e9b029bcf7937520227270445f8100b028",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias"
+    },
+    {
+      "source": "Chapter05.PSQC.Mixed.Exec.reachable_total_chain_bound",
+      "lean": "Chapter05.PSQC.Mixed.Exec.palomar_reachable_total_chain_bound",
+      "module": "Solution",
+      "source_file": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 98,
+      "signature_sha256": "4ea476eac6e870efe26da629e31caa3df21161cc3941ab79ce9bc64bf12c0d30",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias"
+    },
+    {
+      "source": "Chapter05.PSQC.Mixed.Exec.stored_zero_exact",
+      "lean": "Chapter05.PSQC.Mixed.Exec.palomar_stored_zero_exact",
+      "module": "Solution",
+      "source_file": "lean-modern/Chapter05PSQCMixedReturn.lean",
+      "source_start_line": 293,
+      "signature_sha256": "eea3a1d2379552258a878afe9468012d5ab194e2e8d5470fb96e2a14171c3eee",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias"
+    }
+  ],
+  "source_archive": {
+    "local_reference": ".usage/exports/project-s289/proof-sources-lean-4.35.tar.gz",
+    "sha256": "e737a06098a579abc4d1186ca6237d3b91f29bd57e8c52cb15a0a5906184ca81",
+    "url": "https://bernalde.github.io/thesis_ai_remake/downloads/proof-sources-lean-4.35.tar.gz"
+  },
+  "no_canonical_mutation": true,
+  "certificates": [
+    {
+      "path": "formal/CH05-mixed-psc-stored-return-certificate.md",
+      "sha256": "2d1e4799734eb886514662ec32c2a84067ce61a21a048e0fb3d64eb195fa4bd3"
+    }
+  ],
+  "native_dependency_selection": {
+    "cache_sha256": "ea6654461fde78733855375163407dd45b73ab98bac8f6686ef993f95358d30c",
+    "basis": "Accepted native type/definition/constructor constant references, with source-position identities. Theorem proof dependencies are checked in Solution, not assumed as opaque axioms.",
+    "generated_constant_owner_references": {
+      "Chapter05.QOA.Data.f": "Chapter05.QOA.Data",
+      "Chapter05.QOA.Event.restoration": "Chapter05.QOA.Event",
+      "Chapter05.PSQC.Mixed.Exec.State.history": "Chapter05.PSQC.Mixed.Exec.State",
+      "Chapter05.QOA.Event.target": "Chapter05.QOA.Event",
+      "Chapter05.QOA.Event.x": "Chapter05.QOA.Event",
+      "Chapter05.PSQC.Mixed.Event.toQOA.match_1": "Chapter05.PSQC.Mixed.Event.toQOA",
+      "Chapter05.PSQC.Mixed.Event.restoration": "Chapter05.PSQC.Mixed.Event",
+      "Chapter05.PSQC.Mixed.Event.feasible": "Chapter05.PSQC.Mixed.Event",
+      "Chapter05.PSQC.Mixed.RestorationEvent.event": "Chapter05.PSQC.Mixed.RestorationEvent",
+      "Chapter02.PSCSourceAnchor.v": "Chapter02.PSCSourceAnchor",
+      "Chapter05.PSQC.Mixed.FeasibleEvent.source": "Chapter05.PSQC.Mixed.FeasibleEvent",
+      "Chapter05.PSQC.Mixed.Context.data": "Chapter05.PSQC.Mixed.Context",
+      "Chapter02.PSCSourceAnchor.w": "Chapter02.PSCSourceAnchor",
+      "Chapter05.QOA.Event.mk": "Chapter05.QOA.Event",
+      "Chapter05.QOA.Data.Y": "Chapter05.QOA.Data",
+      "Chapter05.PSQC.Mixed.FeasibleEvent.target": "Chapter05.PSQC.Mixed.FeasibleEvent",
+      "Chapter05.PSQC.Mixed.FeasibleEvent.target_mem": "Chapter05.PSQC.Mixed.FeasibleEvent",
+      "Chapter05.PSQC.Mixed.Context.integers": "Chapter05.PSQC.Mixed.Context",
+      "Chapter02.PSCData.Y": "Chapter02.PSCData",
+      "Chapter02.PSCData.t": "Chapter02.PSCData",
+      "Chapter02.PSCData.r": "Chapter02.PSCData",
+      "Chapter02.PSCData.Wrow": "Chapter02.PSCData",
+      "Chapter02.PSCData.G": "Chapter02.PSCData",
+      "Chapter02.PSCData.fiberRows._proof_2": "Chapter02.PSCData.fiberRows",
+      "Chapter02.PSCData.Vrow": "Chapter02.PSCData",
+      "Chapter02.PSCData.fiberRows._proof_1": "Chapter02.PSCData.fiberRows",
+      "Chapter02.PSCData.F": "Chapter02.PSCData",
+      "Chapter02.PSCData.Vbound": "Chapter02.PSCData",
+      "Chapter02.PSCData.E": "Chapter02.PSCData",
+      "Chapter02.PSCData.Wbound": "Chapter02.PSCData",
+      "Chapter02.PSCData.b": "Chapter02.PSCData",
+      "Chapter02.PSCData.c": "Chapter02.PSCData",
+      "Chapter02.PSCData.a": "Chapter02.PSCData",
+      "Chapter02.PSCData.D": "Chapter02.PSCData",
+      "Chapter02.PSCData.C": "Chapter02.PSCData",
+      "Chapter02.PSCSourceAnchor.y": "Chapter02.PSCSourceAnchor",
+      "Chapter05.PSQC.Mixed.Exec.State.incumbent": "Chapter05.PSQC.Mixed.Exec.State",
+      "Chapter05.PSQC.Mixed.Exec.State.lower": "Chapter05.PSQC.Mixed.Exec.State",
+      "Chapter05.QOA.Exec.State.mk": "Chapter05.QOA.Exec.State",
+      "Chapter05.PSQC.Mixed.Exec.State.primaries": "Chapter05.PSQC.Mixed.Exec.State",
+      "Chapter05.QOA.Exec.State.incumbent": "Chapter05.QOA.Exec.State",
+      "Chapter05.QOA.Exec.State.history": "Chapter05.QOA.Exec.State",
+      "Chapter05.PSQC.Mixed.Context.relaxedY": "Chapter05.PSQC.Mixed.Context",
+      "Chapter05.QOA.Data.mk": "Chapter05.QOA.Data",
+      "Chapter05.PSQC.Mixed.couplingLinear._proof_1": "Chapter05.PSQC.Mixed.couplingLinear",
+      "Chapter05.PSQC.Mixed.pointW._proof_1": "Chapter05.PSQC.Mixed.pointW",
+      "Chapter05.QOA.Data.g": "Chapter05.QOA.Data",
+      "Chapter05.QOA.Data.b": "Chapter05.QOA.Data",
+      "Chapter05.QOA.Data.X": "Chapter05.QOA.Data",
+      "Chapter05.QOA.Data.E": "Chapter05.QOA.Data",
+      "Chapter05.QOA.Data.A": "Chapter05.QOA.Data",
+      "Chapter05.PSQC.Mixed.Exec.State.mk": "Chapter05.PSQC.Mixed.Exec.State",
+      "Chapter05.PSQC.Mixed.Exec.Batch.point": "Chapter05.PSQC.Mixed.Exec.Batch",
+      "Chapter05.PSQC.Mixed.Exec.Batch.pool": "Chapter05.PSQC.Mixed.Exec.Batch",
+      "Chapter05.PSQC.Mixed.Exec.pushEvents._f": "Chapter05.PSQC.Mixed.Exec.pushEvents",
+      "Chapter03.OAExec.keepBest.match_1": "Chapter03.OAExec.keepBest",
+      "Chapter05.QOA.Event.objectiveScale": "Chapter05.QOA.Event",
+      "Chapter05.QOA.Token.mk": "Chapter05.QOA.Token",
+      "Chapter05.QOA.Event.constraintScale": "Chapter05.QOA.Event",
+      "Chapter05.Quadratic.MasterData.mk": "Chapter05.Quadratic.MasterData",
+      "Chapter05.QOA.Token.constraintScale": "Chapter05.QOA.Token",
+      "Chapter05.QOA.Token.objectiveScale": "Chapter05.QOA.Token",
+      "Chapter05.QOA.Token.anchor": "Chapter05.QOA.Token",
+      "Chapter02.PSCEntry.data": "Chapter02.PSCEntry",
+      "Chapter05.PSQC.Mixed.FeasibleEvent.scale": "Chapter05.PSQC.Mixed.FeasibleEvent",
+      "Chapter02.PSCAnchor.mu": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.nuW": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.lambda": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.Dr": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.y": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.Dt": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.v": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.w": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.nuV": "Chapter02.PSCAnchor",
+      "Chapter02.PSCAnchor.normalW._proof_2": "Chapter02.PSCAnchor.normalW",
+      "Chapter02.PSCAnchor.normalW._proof_1": "Chapter02.PSCAnchor.normalW",
+      "Chapter05.PSQC.psqcRow._proof_1": "Chapter05.PSQC.psqcRow",
+      "Chapter05.Quadratic.curvature._proof_1": "Chapter05.Quadratic.curvature",
+      "Chapter05.Quadratic.curvature._proof_3": "Chapter05.Quadratic.curvature",
+      "Chapter05.Quadratic.curvature._proof_2": "Chapter05.Quadratic.curvature",
+      "Chapter05.PSQC.Mixed.Context.t_convex": "Chapter05.PSQC.Mixed.Context",
+      "Chapter05.PSQC.Mixed.Context.r_convex": "Chapter05.PSQC.Mixed.Context",
+      "Chapter02.PSCSourceAnchor.Dt": "Chapter02.PSCSourceAnchor",
+      "Chapter02.PSCSourceAnchor.Dr": "Chapter02.PSCSourceAnchor",
+      "Chapter02.pscSelectSourceEntry._proof_1": "Chapter02.pscSelectSourceEntry",
+      "Chapter02.PSCSourceAnchor.slater": "Chapter02.PSCSourceAnchor",
+      "Chapter02.PSCSourceAnchor.minimum": "Chapter02.PSCSourceAnchor",
+      "Chapter02.PSCSourceAnchor.derivative_t": "Chapter02.PSCSourceAnchor",
+      "Chapter02.PSCSourceAnchor.derivative_r": "Chapter02.PSCSourceAnchor",
+      "Chapter02.PSCSourceAnchor.y_mem": "Chapter02.PSCSourceAnchor",
+      "Chapter05.Quadratic.cut._proof_1": "Chapter05.Quadratic.cut",
+      "Chapter05.Quadratic.MasterData.constraintScale": "Chapter05.Quadratic.MasterData",
+      "Chapter05.Quadratic.MasterData.anchor": "Chapter05.Quadratic.MasterData",
+      "Chapter05.Quadratic.MasterData.g": "Chapter05.Quadratic.MasterData",
+      "Chapter05.Quadratic.MasterData.base": "Chapter05.Quadratic.MasterData",
+      "Chapter05.Quadratic.safeScale._proof_1": "Chapter05.Quadratic.safeScale",
+      "Chapter05.QOA.EventValid.match_1": "Chapter05.QOA.EventValid",
+      "Chapter02.weightedLiftObjective._proof_2": "Chapter02.weightedLiftObjective",
+      "Chapter02.weightedLiftObjective._proof_1": "Chapter02.weightedLiftObjective",
+      "Chapter02.weightedLiftObjective._proof_3": "Chapter02.weightedLiftObjective",
+      "Chapter05.QOA.Exec.State.lower": "Chapter05.QOA.Exec.State",
+      "Chapter05.QOA.Data.relaxedY": "Chapter05.QOA.Data",
+      "Chapter05.PSQC.Mixed.Exec.RunResult.decisions": "Chapter05.PSQC.Mixed.Exec.RunResult",
+      "Chapter05.PSQC.Mixed.Exec.run._f": "Chapter05.PSQC.Mixed.Exec.run",
+      "Chapter05.PSQC.Mixed.Exec.RunResult.mk": "Chapter05.PSQC.Mixed.Exec.RunResult",
+      "Chapter05.QOA.Exec.Stop.stored": "Chapter05.QOA.Exec.Stop",
+      "Chapter05.PSQC.Mixed.Exec.RunResult.stop": "Chapter05.PSQC.Mixed.Exec.RunResult",
+      "Chapter05.PSQC.Mixed.Exec.RunResult.state": "Chapter05.PSQC.Mixed.Exec.RunResult",
+      "Chapter05.PSQC.Mixed.Exec.StopCorrect.match_1": "Chapter05.PSQC.Mixed.Exec.StopCorrect",
+      "Chapter05.QOA.Exec.Stop.infeasible": "Chapter05.QOA.Exec.Stop",
+      "Chapter05.QOA.Exec.Stop.exhausted": "Chapter05.QOA.Exec.Stop",
+      "Chapter05.PSQC.Mixed.Exec.AnswerCorrect.match_1": "Chapter05.PSQC.Mixed.Exec.AnswerCorrect",
+      "Chapter05.PSQC.Mixed.Exec.Answer.loop": "Chapter05.PSQC.Mixed.Exec.Answer",
+      "Chapter05.PSQC.Mixed.Exec.Answer.initial": "Chapter05.PSQC.Mixed.Exec.Answer",
+      "Chapter05.PSQC.Mixed.Exec.Answer.infeasible": "Chapter05.PSQC.Mixed.Exec.Answer",
+      "Chapter05.PSQC.Mixed.Exec.solve.match_1": "Chapter05.PSQC.Mixed.Exec.solve",
+      "Chapter05.QOA.Exec.Initialization.integral": "Chapter05.QOA.Exec.Initialization",
+      "Chapter05.QOA.Exec.Initialization.fractional": "Chapter05.QOA.Exec.Initialization",
+      "Chapter05.QOA.Exec.Initialization.empty": "Chapter05.QOA.Exec.Initialization"
+    }
+  },
+  "full_source_command_inventory": [
+    {
+      "declaration": "Chapter02.RealVector",
+      "module": "Chapter02",
+      "kind": "abbrev",
+      "source_start_line": 22,
+      "source_end_line": 22,
+      "source_command_sha256": "735de4fc75e26ecc32be85a050bc9e2a875fe7e89bc945ec1bb9bdae6c2c5b0d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.IntVector",
+      "module": "Chapter02",
+      "kind": "abbrev",
+      "source_start_line": 23,
+      "source_end_line": 23,
+      "source_command_sha256": "14ee6fc1d1447b4374d9ffc19c21408eb4d76a3d581b3ccbf133a69d60dd80cd",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.IsMinimizer",
+      "module": "Chapter02",
+      "kind": "def",
+      "source_start_line": 76,
+      "source_end_line": 77,
+      "source_command_sha256": "f4fbc9478d616732534281c1d9b8869ad9fbab06940f2d03bb3121f5c1ad6ef7",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.Point",
+      "module": "Chapter02Model",
+      "kind": "abbrev",
+      "source_start_line": 18,
+      "source_end_line": 18,
+      "source_command_sha256": "9fcde16f30c880b23018db11badbdf03cd0512b79f790573817896ed73642337",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.LinearForm",
+      "module": "Chapter02Model",
+      "kind": "def",
+      "source_start_line": 30,
+      "source_end_line": 31,
+      "source_command_sha256": "af857882842c2f28d9e2ba760161d1f183862e8684bc08a5f21ee010d9f4bab2",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.affinePolyhedron",
+      "module": "Chapter02PolyhedralNormal",
+      "kind": "def",
+      "source_start_line": 18,
+      "source_end_line": 20,
+      "source_command_sha256": "58dfb836ee5a022ddf03f674a9b15c2b18e5625619ccc4a69ec385dc9bdc50d9",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.weightedX",
+      "module": "Chapter02WeightedRestoration",
+      "kind": "def",
+      "source_start_line": 80,
+      "source_end_line": 81,
+      "source_command_sha256": "942f6cd42f9b5a4e2fb43d2fd6fa088060f433c1519d9f51dc6d1a8518ad6226",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.weightedV",
+      "module": "Chapter02WeightedRestoration",
+      "kind": "def",
+      "source_start_line": 83,
+      "source_end_line": 84,
+      "source_command_sha256": "30b1f58a67235192e51997c52936f3fa165116a6f8169412313935d3dca2c17a",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.weightedInsert",
+      "module": "Chapter02WeightedRestoration",
+      "kind": "def",
+      "source_start_line": 86,
+      "source_end_line": 87,
+      "source_command_sha256": "f6ce24f0d3bbf214038ffd9ef5b556a8b770961d7f1bf4298d2512591c0da40f",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.weightedLiftRows",
+      "module": "Chapter02WeightedRestoration",
+      "kind": "def",
+      "source_start_line": 101,
+      "source_end_line": 105,
+      "source_command_sha256": "c00cc63e855a81da2097bdd733883200d1add92142558b6c7d001a46f40c5780",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.weightedLiftObjective",
+      "module": "Chapter02WeightedRestoration",
+      "kind": "def",
+      "source_start_line": 107,
+      "source_end_line": 108,
+      "source_command_sha256": "2e1a51edefa09ea003a5365e7fa1f739ce2741bc765d7a8e8f617f2c4ae6cacf",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData",
+      "module": "Chapter02PSCModel",
+      "kind": "structure",
+      "source_start_line": 18,
+      "source_end_line": 33,
+      "source_command_sha256": "5fe173b788c5cd4be9428a05ccab7211449750a36232efec4a14dd4c5a0083d4",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.W",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 39,
+      "source_end_line": 40,
+      "source_command_sha256": "846ec5b31bb23cbeb822bf4dab3fec1e4979598f0e9bcbbf729d9af74d5b5310",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.V",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 42,
+      "source_end_line": 43,
+      "source_command_sha256": "2b603937b32be41b6f175dd12aae682ac1a430cb3fc8451cfd83de2a521f4d51",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.objective",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 45,
+      "source_end_line": 47,
+      "source_command_sha256": "a84ba637ed2f6d5227341f245984fa133c91bb3f542c4591831ac42f6f887186",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.nonlinear",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 49,
+      "source_end_line": 51,
+      "source_command_sha256": "866e738e5c1bda9802ffd16fe18adcda740ea47ef2bab34bf2f2811acd522039",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.coupling",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 53,
+      "source_end_line": 55,
+      "source_command_sha256": "6631d4dd9ca625c0084f2042a47d9a50c0bb29507f2141afbd15aa0688bae25d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberRows",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 65,
+      "source_end_line": 69,
+      "source_command_sha256": "d6bcf7d1b8ac06d4dd43813be21fcf8f603abf4dd7ac3e839ffb327c63cba853",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberBounds",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 71,
+      "source_end_line": 73,
+      "source_command_sha256": "4bf4fda43bcdcfaa2ff8636cd6a999c06fb8945309e716fc1c52291517ebe452",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.affineFiber",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 75,
+      "source_end_line": 76,
+      "source_command_sha256": "6e8b28843ae0385e563aaf4b3288ddbe541ee45a3e4cc50f8ab0bbb653d92003",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberObjective",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 78,
+      "source_end_line": 79,
+      "source_command_sha256": "fbd9ddde17b519cb3d585894731189a89ebd6c70512158fd7456f4175cbe4e2d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberNonlinear",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 81,
+      "source_end_line": 83,
+      "source_command_sha256": "6bb220218c988c987d63de4efd8bb2735b2f15ade64e31406e21437684b63891",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCData.fiberFeasible",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 85,
+      "source_end_line": 86,
+      "source_command_sha256": "0a1f4dfb7e84556717140010efb2d42ba0f4f28939a509216058f08528bc1b1d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCAnchor",
+      "module": "Chapter02PSCModel",
+      "kind": "structure",
+      "source_start_line": 161,
+      "source_end_line": 170,
+      "source_command_sha256": "951fab1f99b9a57faa4920b271a093b89953d7ee55eb6f74acd882bb99975c22",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCAnchor.normalW",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 172,
+      "source_end_line": 173,
+      "source_command_sha256": "f1e0de6a73cfffd4173d313a179c72cdf34f6ea46fec0a0baf42a089cc174e6e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCAnchor.normalV",
+      "module": "Chapter02PSCModel",
+      "kind": "def",
+      "source_start_line": 175,
+      "source_end_line": 176,
+      "source_command_sha256": "edae87207755e1ef618b07150ff089b2537446799d60ee75029dd7901fac7425",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCKKT",
+      "module": "Chapter02PSCModel",
+      "kind": "structure",
+      "source_start_line": 178,
+      "source_end_line": 197,
+      "source_command_sha256": "b9c46cb6cd720233d729085566860fd7c0d46a714c5c63f96853dae1ea619b79",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.PSCEntry",
+      "module": "Chapter02PSCModel",
+      "kind": "structure",
+      "source_start_line": 229,
+      "source_end_line": 231,
+      "source_command_sha256": "589d42191aa52d5dfb2dad7fe3fbb34300ab32953046741d5e30157c0b3417be",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.pscRow",
+      "module": "Chapter02PSCOrder",
+      "kind": "def",
+      "source_start_line": 26,
+      "source_end_line": 29,
+      "source_command_sha256": "7a62cf72a97a3da3ca6fcc3139fa90812170bccd3c01a3c88a8161cca4796be3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.tangent",
+      "module": "Chapter05QuadraticAnalytic",
+      "kind": "def",
+      "source_start_line": 22,
+      "source_end_line": 22,
+      "source_command_sha256": "10364549482899e0efa4a8800a7efa5761469983bb15dd107e93de09c94654e9",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.curvature",
+      "module": "Chapter05QuadraticAnalytic",
+      "kind": "def",
+      "source_start_line": 23,
+      "source_end_line": 24,
+      "source_command_sha256": "525802dc218bdfa5c7d46f0f6ce578d3c726ce75146e2811ab490accf63568ac",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.cut",
+      "module": "Chapter05QuadraticAnalytic",
+      "kind": "def",
+      "source_start_line": 25,
+      "source_end_line": 26,
+      "source_command_sha256": "f1977b642dfb26505a52ca80f750b6479cad2961a9df5a65c90e93c83a590d73",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.positiveCurvatureDomain",
+      "module": "Chapter05QuadraticScale",
+      "kind": "def",
+      "source_start_line": 19,
+      "source_end_line": 20,
+      "source_command_sha256": "2f36ac2e043368279b8f09e4bd1d7534519b3722e98f867cdb1e84d9eb995567",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.ratioSet",
+      "module": "Chapter05QuadraticScale",
+      "kind": "def",
+      "source_start_line": 22,
+      "source_end_line": 24,
+      "source_command_sha256": "b8592fc6d2e6f5653a311919c1a7d2de580c648525887be9da840b0a8dd18bad",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.safeScale",
+      "module": "Chapter05QuadraticScale",
+      "kind": "def",
+      "source_start_line": 26,
+      "source_end_line": 29,
+      "source_command_sha256": "e7435182f41ce88def39859d37439ae17de27b8be97d6a03aa1ee46af6d046ef",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.lagrangian",
+      "module": "Chapter05PSQCAnalytic",
+      "kind": "def",
+      "source_start_line": 19,
+      "source_end_line": 23,
+      "source_command_sha256": "f1a448175e700ad488929fa6e9cd3afd027d740cd8b3132bbbd2d53fcee7cbb7",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.psqcRow",
+      "module": "Chapter05PSQCAnalytic",
+      "kind": "def",
+      "source_start_line": 30,
+      "source_end_line": 32,
+      "source_command_sha256": "c476cb4b089a1c9f4dc5183e2d247ad514a15160fae8eaad535f169f7143ce31",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.fullCut",
+      "module": "Chapter05PSQCAnalytic",
+      "kind": "def",
+      "source_start_line": 34,
+      "source_end_line": 36,
+      "source_command_sha256": "476641aeb33278c83f457ae9973d583019483128596042e75a876b787c4e3b12",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.pscEnvelopeRows",
+      "module": "Chapter02PSCEnvelope",
+      "kind": "def",
+      "source_start_line": 22,
+      "source_end_line": 23,
+      "source_command_sha256": "ef608dd60c7687d6b10895e2db05f65b536ce8536e7ce697863962fceaf9380e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.pscEnvelopeEpigraph",
+      "module": "Chapter02PSCEnvelope",
+      "kind": "def",
+      "source_start_line": 32,
+      "source_end_line": 33,
+      "source_command_sha256": "c89480b327222ea61288ef0fe951e481bccc262d8aa31ccf5a48bc3bf7b9e7e5",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.psc_entry_exists_of_minimum",
+      "module": "Chapter02PSCKKT",
+      "kind": "theorem",
+      "source_start_line": 283,
+      "source_end_line": 294,
+      "source_command_sha256": "03966092902611e743acb1ad9b879a817e4af1507bd1beec5487ebf933984905",
+      "full_type_sha256": "f7e1735b2a88ee8f967f90e97588303511f88d6b071ec6e37d27c8e4dc92833e",
+      "role": "necessary proof support"
+    },
+    {
+      "declaration": "Chapter02.PSCSourceAnchor",
+      "module": "Chapter02PSCSource",
+      "kind": "structure",
+      "source_start_line": 21,
+      "source_end_line": 31,
+      "source_command_sha256": "248c7d541cc872d88100ed11127cc1b4856c4c83ce8c5faa8f881950b80df2a8",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter02.pscSelectSourceEntry",
+      "module": "Chapter02PSCSource",
+      "kind": "def",
+      "source_start_line": 41,
+      "source_end_line": 45,
+      "source_command_sha256": "f7363d785cca7cd05bc100ee63fca33a6ad9fd073b3ef679c41c43b8f0712f73",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.r_onV",
+      "module": "Chapter05PSQCSource",
+      "kind": "theorem",
+      "source_start_line": 28,
+      "source_end_line": 29,
+      "source_command_sha256": "e198a49bdb8ccd6866a50e087acabcf044a1b3e2d23945e1ec784df51bc7daaa",
+      "full_type_sha256": "e338940b04b3ee2ae63d5dcbbb0cd1f3357e8e35763dc49ccb9062491579752f",
+      "role": "necessary proof support"
+    },
+    {
+      "declaration": "Chapter05.PSQC.t_onV",
+      "module": "Chapter05PSQCSource",
+      "kind": "theorem",
+      "source_start_line": 31,
+      "source_end_line": 33,
+      "source_command_sha256": "4112b2245640247ed668bca0a033602c249378ff8551d1cc0632ab8ac3173e50",
+      "full_type_sha256": "d0a53043ff8dfff96800580e1e8eed5b85485ed97318359ceafdde4f79281745",
+      "role": "necessary proof support"
+    },
+    {
+      "declaration": "Chapter05.PSQC.sourceEntry",
+      "module": "Chapter05PSQCSource",
+      "kind": "def",
+      "source_start_line": 35,
+      "source_end_line": 38,
+      "source_command_sha256": "85f056c34e1ceb7d7ef6b5ba94b6702dc9cfce4bca5693cec6557d948be0faaa",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.Quadratic.MasterData",
+      "module": "Chapter05QuadraticMaster",
+      "kind": "structure",
+      "source_start_line": 18,
+      "source_end_line": 24,
+      "source_command_sha256": "6a5fa8b8389e3af4c5989902a3c4b2d99bac7131d94220251edac63ecfcbb0f6",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter03.OAKKT.intCast",
+      "module": "Chapter03OAKKTSource",
+      "kind": "def",
+      "source_start_line": 18,
+      "source_end_line": 18,
+      "source_command_sha256": "c382a50cc01dfc9561c343bc3a6d3089c6132cb07c54ccb5ddf0c8c52aa67e89",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data",
+      "module": "Chapter05QOAModel",
+      "kind": "structure",
+      "source_start_line": 19,
+      "source_end_line": 27,
+      "source_command_sha256": "0bd3533dd45b869354ba1599ab0cae1d2f3371f438befc6fca4bab627bf3b6cc",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.affineFiber",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 29,
+      "source_end_line": 30,
+      "source_command_sha256": "d94906483148dc6607d3b9edcac80413568c9807c12e16963a4965ed0cc9e9c3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.hardFiber",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 32,
+      "source_end_line": 33,
+      "source_command_sha256": "c4e1969886e3447160ed6015bc52877111a33de92972570ff4233677bb86706b",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.fiberObjective",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 35,
+      "source_end_line": 36,
+      "source_command_sha256": "7bdf1d48bdab8c511743b6c2e3d799dc6c3b9a31fd2ddcfb27b91e53d94fa510",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.soft",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 38,
+      "source_end_line": 39,
+      "source_command_sha256": "307dff5d3d8081c1a45ba575d5efdebaa1bf93cae39ab57c08c93787ef937f1f",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.feasibleFiber",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 41,
+      "source_end_line": 42,
+      "source_command_sha256": "65bdc73a95cc4e1d7c484d7264e6cbddebadc1a1e20d9852d3666879026f3ee7",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.base",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 44,
+      "source_end_line": 45,
+      "source_command_sha256": "c25161ef0a95688575cf281baeb6520ab645a94d3603afe7ae7e8fa515e0cbbe",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.original",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 47,
+      "source_end_line": 48,
+      "source_command_sha256": "73f67d80f77d83e1d3c39fbb0faabc7601d59ea2981b4eeb1622f8b673273648",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.relaxation",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 50,
+      "source_end_line": 52,
+      "source_command_sha256": "e4909c34333e2d39ee3b05d2b9abad40b5328d8a551c8207a4822b039b5763a3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.activeY",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 54,
+      "source_end_line": 56,
+      "source_command_sha256": "ba6f5301edfd5b096051b32de08e43b30e554271fc59c42ca2a85900d88ced24",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Token",
+      "module": "Chapter05QOAModel",
+      "kind": "structure",
+      "source_start_line": 74,
+      "source_end_line": 77,
+      "source_command_sha256": "5b31e5f6020b42c6da02959dbea88e87363bcf4b3b0c384d574fff1ba05299bf",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Token.Safe",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 79,
+      "source_end_line": 83,
+      "source_command_sha256": "276ddfaa86af530ad46b1824fbc22421b87764e5f11a02d4d1c7917d9276fc58",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.masterData",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 85,
+      "source_end_line": 87,
+      "source_command_sha256": "73c621b1bdab78a8f4922bb32f5253d8a39c30695f502f95f98e8237ee42fe10",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.restSet",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 154,
+      "source_end_line": 156,
+      "source_command_sha256": "2c0a3fcbf65fbf44f5d09f35e6c4d530eaf05e00f0ff56ce4f00bc9acf87ce55",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Data.restCost",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 158,
+      "source_end_line": 159,
+      "source_command_sha256": "46c13699b0ea57c8f8b4235757d7a3bc06fbb883d3fe1d82b8175efc97b507df",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Event",
+      "module": "Chapter05QOAModel",
+      "kind": "structure",
+      "source_start_line": 177,
+      "source_end_line": 183,
+      "source_command_sha256": "3314caa056466f32315a683f2168483bccfec293d5e4015b90db60cb9db41f85",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Event.anchor",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 185,
+      "source_end_line": 186,
+      "source_command_sha256": "751e0e141f894fe371419ebc7f28d04e84c845aaa57c752d6b9ce300796d0fc3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Event.token",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 188,
+      "source_end_line": 189,
+      "source_command_sha256": "59f8783db4b5612dc9f24304d642f733fff927888f6b00c92b7038ee0e4bfc0c",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.EventValid",
+      "module": "Chapter05QOAModel",
+      "kind": "def",
+      "source_start_line": 191,
+      "source_end_line": 195,
+      "source_command_sha256": "fb66e8ec1b669dc73a7d086f968389cc15d8a4dc4ea00ded476fc7cb23e54a10",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.constraintBase",
+      "module": "Chapter05QOAAvailability",
+      "kind": "def",
+      "source_start_line": 31,
+      "source_end_line": 33,
+      "source_command_sha256": "50c5f77b66eda6f047f1170cb6bd06a9cce0608f8d4ec8a5d0dd3783cd78745c",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Context",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "structure",
+      "source_start_line": 18,
+      "source_end_line": 35,
+      "source_command_sha256": "c988e9623db78afa5242c6ab6861c4e921e455690e744d93a0b643f4955ec5ab",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.pointW",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 37,
+      "source_end_line": 38,
+      "source_command_sha256": "403400e052ec5816cb4a04bab832d711021315a16535f858d95ac391bfe1cd9d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.couplingLinear",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 44,
+      "source_end_line": 46,
+      "source_command_sha256": "cea208b46afd0db986a61bc1d59a24f9130b8e83eca4282fcf29e756e646d240",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Context.qd",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 48,
+      "source_end_line": 56,
+      "source_command_sha256": "2263a2090a76ed07b17b5931c8d92503cbf5bf1117a4712abe3ef2fc0e7e361d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "structure",
+      "source_start_line": 196,
+      "source_end_line": 201,
+      "source_command_sha256": "2078aa84f77a761f1b3d78617803cf5d075112f3c80945da01eec2f67d5dd13b",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent.entry",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 203,
+      "source_end_line": 204,
+      "source_command_sha256": "27307e5c97480b23475f34b305cd654110d2b75556431b612b21c052b1d1ffd2",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent.Valid",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 206,
+      "source_end_line": 208,
+      "source_command_sha256": "53762c85a0fa6db1c0704ae56efff76657bd6a6e7c75f73d7e39c28bb930d8a7",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.FeasibleEvent.toQOA",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 210,
+      "source_end_line": 211,
+      "source_command_sha256": "093d18990a84135d99ba47f71f2b5c428dd8b34836f7c04351991bd913497d67",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.RestorationEvent",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "structure",
+      "source_start_line": 230,
+      "source_end_line": 233,
+      "source_command_sha256": "1ac5c5de2ead9d3d24d7d64c774037aeb42186b877425f196c6e83f28dd57236",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "inductive",
+      "source_start_line": 235,
+      "source_end_line": 237,
+      "source_command_sha256": "97f943770f9827c9dbe4c6b733950c4ba154c60374e435e977690083ab1061eb",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.toQOA",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 239,
+      "source_end_line": 241,
+      "source_command_sha256": "93ad881d7a8cfc1b9854133edc422d1291d376559c44188049a2148cfffc152e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.target",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 243,
+      "source_end_line": 243,
+      "source_command_sha256": "be13dc5d5223be23c810d83a75f051916d16bf0dc5b983b0209d683ec8d6a4ba",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.anchor",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 244,
+      "source_end_line": 244,
+      "source_command_sha256": "f786007a04650e4a50a216682252175736ca126419cf29f821890181e43639ea",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.EventValid",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 246,
+      "source_end_line": 248,
+      "source_command_sha256": "22b7e41a1477f7c69c0527a1438cb41517214252dd9ded6b1614d3897b654d78",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.constraintTokens",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 287,
+      "source_end_line": 289,
+      "source_command_sha256": "42c9b71cb8ddbd9d895dd1115c552c91989f1a8ce6041e64dfed19f7346e149e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Event.objectiveRows",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 291,
+      "source_end_line": 293,
+      "source_command_sha256": "2d196408ce2bb21ede816e2365a847d97c0c74b0b905e5b0b8ea825e41869376",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.constraintTokens",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 295,
+      "source_end_line": 297,
+      "source_command_sha256": "0ebb8aaf82c84b4ad9c2c71e9084ef25e04571335a90ba727583f6ecd8dd5d18",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.objectiveRows",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 299,
+      "source_end_line": 301,
+      "source_command_sha256": "7c66de69f8c5d9abb430a7c2e1d40ac39c4e62aef61c2d5793d2b0546d183701",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.master",
+      "module": "Chapter05PSQCMixedModel",
+      "kind": "def",
+      "source_start_line": 303,
+      "source_end_line": 306,
+      "source_command_sha256": "c43e188cf37f772b82ffc2655389c22a8e96a2802b5caecf0354944a06a17ed3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter03.OAKKT.integral",
+      "module": "Chapter03OAKKTMaps",
+      "kind": "def",
+      "source_start_line": 68,
+      "source_end_line": 68,
+      "source_command_sha256": "53d9bb9a8a412fb011403e45f6821b6f9297318b491fd31131df3b28d6880a99",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter03.OAExec.keepBest",
+      "module": "Chapter03OAExecState",
+      "kind": "def",
+      "source_start_line": 49,
+      "source_end_line": 53,
+      "source_command_sha256": "b8cc62c4756cb3ff38d85932ba82291781e3d5a8a2d8bd073822b284abbab5d9",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.State",
+      "module": "Chapter05QOAState",
+      "kind": "structure",
+      "source_start_line": 17,
+      "source_end_line": 21,
+      "source_command_sha256": "8b3ebdd2210799837e2fdcd88e45e2adcea05ee6c5d4cde1b62d58543e6e374c",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.SeedValid",
+      "module": "Chapter05QOAState",
+      "kind": "def",
+      "source_start_line": 32,
+      "source_end_line": 33,
+      "source_command_sha256": "a83076ba71467a711cb5d571e24e93d256ce2358fecf0b7c5e056f3f93ed1d99",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.loopOpen",
+      "module": "Chapter05QOAState",
+      "kind": "def",
+      "source_start_line": 35,
+      "source_end_line": 36,
+      "source_command_sha256": "00eb28342d1274034c8c62f29298e81e4a7149620f80ebf931514641a784bb59",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.nextIncumbent",
+      "module": "Chapter05QOAState",
+      "kind": "def",
+      "source_start_line": 75,
+      "source_end_line": 77,
+      "source_command_sha256": "be7a3f9bffc96e51f38f66f5f3c745aabf0260df2ea81ab94dc06bbd27d38cd5",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.Stop",
+      "module": "Chapter05QOAReturn",
+      "kind": "inductive",
+      "source_start_line": 167,
+      "source_end_line": 170,
+      "source_command_sha256": "99ee5da2a7812b18155aa5d34ee0f8ab9dd3ea204307f899d423fea1405034bf",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.StoredCorrect",
+      "module": "Chapter05QOAReturn",
+      "kind": "def",
+      "source_start_line": 218,
+      "source_end_line": 221,
+      "source_command_sha256": "f2a82b477fc4d98252fe33f2284fc9927b06d9645d8871a02c89164d7c6d6802",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.QOA.Exec.Initialization",
+      "module": "Chapter05QOAReturn",
+      "kind": "inductive",
+      "source_start_line": 314,
+      "source_end_line": 319,
+      "source_command_sha256": "f13602059be57720b3796a3ac4fbf7c305a3742d428c9bbd50065dfca4f7a65e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.State",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "structure",
+      "source_start_line": 17,
+      "source_end_line": 21,
+      "source_command_sha256": "24567207f8bbe5cadd7ff5601d0a3701dd90648d2514b636ea4e18602d9ca629",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.State.project",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 23,
+      "source_end_line": 24,
+      "source_command_sha256": "847d4e406280d16f6bd83b630659c0259613bf60f097397493f1e5f4264a7b25",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.initialState",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 26,
+      "source_end_line": 27,
+      "source_command_sha256": "8be041f6d5659b1d443c92a528194397a58e9e4045df420c683a364e2bcefb80",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.loopOpen",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 29,
+      "source_end_line": 30,
+      "source_command_sha256": "269ab94a1d9aa60f05554b926d0a9e3ab6b8a68c406b76389c0609cda20508d8",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "structure",
+      "source_start_line": 32,
+      "source_end_line": 39,
+      "source_command_sha256": "8d6b868af0fb3a4f4bea7305ad70630db2f3197ea4d79119fb8b31644fca4477",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch.events",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 43,
+      "source_end_line": 44,
+      "source_command_sha256": "3f1f8dcd16bf128a04de01cddc5f3205fb2bd429420d5949ebe4fc61057b7fce",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "theorem",
+      "source_start_line": 52,
+      "source_end_line": 55,
+      "source_command_sha256": "450908902249c272fd11cb4322c9216fc97741d80d74f4bd6aa81d036d1901be",
+      "full_type_sha256": "e108456763ed2fef09f7eee889ccf03eb6f9c7523bf317cf5f1eb13e1ce19900",
+      "role": "necessary proof support"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 57,
+      "source_end_line": 58,
+      "source_command_sha256": "3d2848217c5fd5ca3746d1a9f1423dbef83771bd368a2ede893e81368f981344",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.pushEvent",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 72,
+      "source_end_line": 73,
+      "source_command_sha256": "48b2b2191c2216a7d42f475381c471c506f5646a1777c70685b019d2a1c62e9c",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.pushEvents",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 75,
+      "source_end_line": 77,
+      "source_command_sha256": "0f6ae05c51dd112e8ff83ba7fab103ee07313626a7153c6c6e54d255c5e99af4",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.advance",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "def",
+      "source_start_line": 103,
+      "source_end_line": 105,
+      "source_command_sha256": "98a8a779c8f0c317d7d0faf5343951d489e1f82eaa79fc3ae35ae3a09c1ea5fe",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.RawStep",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "inductive",
+      "source_start_line": 118,
+      "source_end_line": 121,
+      "source_command_sha256": "e98405e600f62903263841a72126edad3f631f9351dc839345dc3a57c3742526",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Reachable",
+      "module": "Chapter05PSQCMixedState",
+      "kind": "inductive",
+      "source_start_line": 123,
+      "source_end_line": 127,
+      "source_command_sha256": "c2ab83ae82a93f6262491ffb519af27116cd6cc52a4faf92865157c0fac9c299",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.reachable_total_chain_bound",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 98,
+      "source_end_line": 108,
+      "source_command_sha256": "3e998cc38811809dcc7c6a489ab79d416c46475d54d9009d1558efe7eabe6204",
+      "full_type_sha256": "4ea476eac6e870efe26da629e31caa3df21161cc3941ab79ce9bc64bf12c0d30",
+      "role": "main"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Decision",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "inductive",
+      "source_start_line": 150,
+      "source_end_line": 153,
+      "source_command_sha256": "81986fc3ee21c34910b1609ffa0f5045f2f1db600c53b4d27a7f9e6dda32afb0",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Selector",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "abbrev",
+      "source_start_line": 169,
+      "source_end_line": 170,
+      "source_command_sha256": "abc8909a824d5c177d7d6658d9ad040ac394006a6c85413547a2d89c26ec3ccb",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 175,
+      "source_end_line": 178,
+      "source_command_sha256": "febcf4409bcde2602bc65bd51591d03f06cfaab2f7a7a5605e7156d5fc45c379",
+      "full_type_sha256": "aa44226fe5885f9dee18bb90882afe0d6cb986e5073ee675fb2a9cbabf6bd8eb",
+      "role": "necessary proof support"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.RunResult",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "structure",
+      "source_start_line": 180,
+      "source_end_line": 183,
+      "source_command_sha256": "51566b39a960e842366b5c0b50d91a689f37a2f6639693e9155d5809fae80135",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.closedResult",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "def",
+      "source_start_line": 185,
+      "source_end_line": 186,
+      "source_command_sha256": "e44877b03316e9851c5c77ef5f3c0c19fcb162930a794403ebc8c1022124980b",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.run",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "def",
+      "source_start_line": 189,
+      "source_end_line": 199,
+      "source_command_sha256": "2fb586aa2f6ba27b3f35e9dee60a82f41307ecc5a3d81f712b359a670c07469e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.StoredCorrect",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "def",
+      "source_start_line": 223,
+      "source_end_line": 225,
+      "source_command_sha256": "2ba00b3437c3b0aece525fc2aef0530e06091fb246fb2253b09b468c000bb373",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.StopCorrect",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "def",
+      "source_start_line": 227,
+      "source_end_line": 230,
+      "source_command_sha256": "b474b8918d4c3d241fef07d0d687d4f8e405e947001c064125793b28b6d68b92",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.source_selector_finite_return",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 285,
+      "source_end_line": 291,
+      "source_command_sha256": "d10402224830d4b31065a7e2eaa0a6686338e7b229c05ffcdd8539cea8fdc8cc",
+      "full_type_sha256": "bc5354415232d993e0c1ad75fd264705b4593383cc337d18f61a106a62f4c531",
+      "role": "main"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.stored_zero_exact",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 293,
+      "source_end_line": 294,
+      "source_command_sha256": "97ef61a7c0e7bda609f0661056ebcf1151d20399fcb10c6bf41e62f2c35c0abd",
+      "full_type_sha256": "eea3a1d2379552258a878afe9468012d5ab194e2e8d5470fb96e2a14171c3eee",
+      "role": "main"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.initialization_exists",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 296,
+      "source_end_line": 298,
+      "source_command_sha256": "c0cfa596d6c613c6d2116510b1c35daac8c321850dbe4b612902f8e536b04cab",
+      "full_type_sha256": "db4893bb2c5b9636a05b1302fb9172e9b029bcf7937520227270445f8100b028",
+      "role": "main"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.Answer",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "inductive",
+      "source_start_line": 300,
+      "source_end_line": 303,
+      "source_command_sha256": "7ddbed125d2be61c7161c2567b714867926f72bb7eff81743e7fe4d9baca1156",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.solve",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "def",
+      "source_start_line": 305,
+      "source_end_line": 311,
+      "source_command_sha256": "924f70ef347a908a5fa96e4f3ad868f6b8d65613695745ad66d4237b816d64c8",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.AnswerCorrect",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "def",
+      "source_start_line": 313,
+      "source_end_line": 317,
+      "source_command_sha256": "2098814582d170bc166ee91c0f749cf4c2e441d0a87fb67187c8fba7e59cbf9a",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.source_initialized_return",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 321,
+      "source_end_line": 331,
+      "source_command_sha256": "f6a82bd0229aed71e4f51b381513b2a684723ce9ddd2cc82fd4ad3d063e9a51c",
+      "full_type_sha256": "600cc4da5d9fb54168b665cd3b1d8d5db05dba9d98ad1c93b43cc19464730e2b",
+      "role": "main"
+    },
+    {
+      "declaration": "Chapter05.PSQC.Mixed.Exec.source_selector_integer_bound",
+      "module": "Chapter05PSQCMixedReturn",
+      "kind": "theorem",
+      "source_start_line": 336,
+      "source_end_line": 342,
+      "source_command_sha256": "fd8ef2cbf95a3813cc22bbb1d808a35b3aed6073adc570b7e236f868e581c3da",
+      "full_type_sha256": "f21b740cb700992cf77729da17b1bcf5494f538104445623bc47c224911f8e16",
+      "role": "main"
+    }
+  ],
+  "proof_support_target_count": 14,
+  "formatting_policy": "Only repeated generated boilerplate and namespace/directive boundary empty lines removed; full original main types and all computational expressions retained.",
+  "source_generated_numeral_fidelity": {
+    "scope": "Exact source-generated numeral-proof identity sharing; full computational body comparison preserved",
+    "source": ".usage/exports/project-s284/packages/quadratic-safe-scale/Challenge.lean",
+    "source_file_sha256": "9983760d7ec1ac0ad78e765cc4ff8e331c1fc7e829335d145a077a42f8933a29",
+    "completed_proof": "theorem safeScale._proof_1 : Nat.AtLeastTwo (1 + 1) :=\n  @Nat.instAtLeastTwoHAddOfNat 1 (@Nat.instNeZeroSucc 0)",
+    "completed_proof_sha256": "9cf934e026aa567403972e13850e47f29269702ed22f79ec84ff29681e871ab8",
+    "explicit_source_definition_sha256": "e545ce79c7a35f9c56a7f699f31c1a5c3240669d389ea7440aed33f0e75db009",
+    "original_canonical_source_surface_sha256": "e7435182f41ce88def39859d37439ae17de27b8be97d6a03aa1ee46af6d046ef",
+    "source_expression_difference": "Only the numeral2elaboration is made explicit with the same source Nat.AtLeastTwo witness; mathematical formula, domain, clipped infimum/empty branch and all full theorem types unchanged.",
+    "actual_current_source_facts": "ch05-notes/PSC-SAFESCALE-ACTUAL-FACTS.json",
+    "facts_sha256": "ac75b1be04d076775060225865cc590bfc4c14c7f8f384943714e5d9808c423d",
+    "not_a_comparator_selected_proof_body_exemption": true,
+    "genuine_recursive_computational_and_witness_body_comparison_required": true,
+    "extra_axiom_audit": "Chapter05.Quadratic.safeScale._proof_1",
+    "new_research_credit": false
+  },
+  "completed_closed_source_proof_fidelity": {
+    "scope": "Complete ordinary source types/lambda bodies of fiberRows,normalW,normalV,pointW,couplingLinear and curvature, with exact source proof arguments and literal source instance syntax",
+    "source_receipts": [
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag1/result.json",
+        "sha256": "956f0be050b659e2fb16160c6fc4135afdea49df49066a01a4fcefa78d78891c"
+      },
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag2/result.json",
+        "sha256": "43e6301335d4a235eb37fb0f4aed641179d1c4f66f734668c444689a38216601"
+      }
+    ],
+    "source_prints": [
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag1/002-diagnostic-audit.stdout.txt",
+        "sha256": "5b0faef4d88c205548c4ed49b23c2fed8df497602f6f95584ff4cca793d73bdc"
+      },
+      {
+        "path": ".usage/exports/project-s290/verification/ch05-mixed-master-c01-diag2/002-diagnostic-audit.stdout.txt",
+        "sha256": "999598bd114d0a1c434e63e803827072bfc24f20a81e781a871c7248e57ccdbc"
+      }
+    ],
+    "current_actual_census": "90source interface types/levels/hints/safety/mutual names all match; six actual bodies differ only generated proof-name roles, including existing fiberRows._proof_1 with a different proposition; ALL needed source helper propositions, not just set differences, are reproduced explicitly.",
+    "ordinary_syntax": "17literal source instance/type notation expansions including finite vector/scalar-form templates. All inline expressions are ordinary checked source terms; seven adjacent identical-context theorem-only namespace blocks are merged. No mathematical interface token, data declaration, proof premise or computational expression is omitted.",
+    "completed_source_proof_targets": [
+      {
+        "declaration": "Chapter02.PSCData.fiberRows._proof_1",
+        "exact_prop": "@ContinuousAdd.{0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Distrib.toAdd.{0} Real\n    (@NonUnitalNonAssocSemiring.toDistrib.{0} Real\n      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Real\n        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real\n          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real\n            (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter02.PSCData.fiberRows._proof_2",
+        "exact_prop": "@RingHomCompTriple.{0, 0, 0} Real Real Real Real.semiring Real.semiring\n  Real.semiring (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter02.PSCAnchor.normalW._proof_1",
+        "exact_prop": "@SMulCommClass.{0, 0, 0} Real Real Real\n  (@Algebra.toSMul.{0, 0} Real Real Real.instCommSemiring (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring)\n    (@Algebra.id.{0} Real Real.instCommSemiring))\n  (@instSMulOfMul.{0} Real\n    (@Distrib.toMul.{0} Real\n      (@instDistribOfSemiring.{0} Real (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter02.PSCAnchor.normalW._proof_2",
+        "exact_prop": "@ContinuousConstSMul.{0, 0} Real Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@instSMulOfMul.{0} Real Real.instMul)",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter05.PSQC.Mixed.pointW._proof_1",
+        "exact_prop": "@RingHomCompTriple.{0, 0, 0} Real Real Real Real.semiring Real.semiring\n  Real.semiring (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))\n  (@RingHom.id.{0} Real (@Semiring.toNonAssocSemiring.{0} Real Real.semiring))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter05.PSQC.Mixed.couplingLinear._proof_1",
+        "exact_prop": "@ContinuousAdd.{0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Distrib.toAdd.{0} Real\n    (@NonUnitalNonAssocSemiring.toDistrib.{0} Real\n      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Real\n        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real\n          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real\n            (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      },
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_1",
+        "exact_prop": "@SMulCommClass.{0, 0, 0} Real Real Real\n  (@Algebra.toSMul.{0, 0} Real Real Real.instCommSemiring (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring)\n    (@Algebra.id.{0} Real Real.instCommSemiring))\n  (@instSMulOfMul.{0} Real\n    (@Distrib.toMul.{0} Real\n      (@instDistribOfSemiring.{0} Real (@CommSemiring.toSemiring.{0} Real Real.instCommSemiring))))",
+        "completion": "Ordinary Mathlib infer_instance; current genuine proof/type/axiom/kernel gates still required",
+        "role": "Source compiler proof support only, no mathematical research credit"
+      }
+    ],
+    "curvature_fidelity": "Reuse exact ordinary full source spelling whose100source type/value/metadata fields matched in PSCcycle4diag2; own current full gate still required, no cross-packet PASS transfer.",
+    "monomorphic_universe_fidelity": "Five finite Real parents infer only literal zero universes; all nonzero printed levels retained. Generic curvature uses exact sourceu_1/DFunLike levels. Actual full comparison remains decisive.",
+    "formatting": "Repeated generated comments and redundant namespace boundaries removed; nine standard closed helper headers and five explicit source bodies reflowed to118columns. Seven equal adjacent theorem-only namespace contexts merged; every full original main header remains byte-identical.",
+    "computational_body_or_type_exemptions": false,
+    "main6fulltypes_repairedSolution_47sourcecopies_pins_axioms_checkers_unchanged": true
+  },
+  "retained_pre_cycle01_closed_proof_preparation": {
+    "scope": "Only actual source-generated closed proof-name sharing in complete source definitions; mathematical definitions/types/hypotheses remain unchanged",
+    "current_complete_census": ".usage/exports/project-s290/ch05-notes/PSC-COMPLETE-CENSUS-FACTS02.json",
+    "census_sha256": "f6ad8b83a977ae26fbe1b2e7b1714f4ab3843ecc65874f5eee08d944c4b62dfe",
+    "exact_source_propositions_print_receipt_sha256": "75624cc8c3313dae25d420e4ea4e2d1ef697a06d8ee73c9bb41eeb72898a96b9",
+    "source_stdout_sha256": "fa816961852984b897b590609c60b9c112172356141bcac4cb8a132820e729c2",
+    "completed_source_proof_targets": [
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_2",
+        "exact_prop": "@ContinuousConstSMul Real Real\n  (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))\n  (@instSMulOfMul Real Real.instMul)",
+        "completion": "Ordinary checked infer_instance from existing Mathlib standard structures; no research axiom",
+        "role": "Necessary closed source proof support only, not research result"
+      },
+      {
+        "declaration": "Chapter05.Quadratic.curvature._proof_3",
+        "exact_prop": "@ContinuousAdd Real\n  (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))\n  (@AddSemigroup.toAdd Real\n    (@AddMonoid.toAddSemigroup Real\n      (@SubNegMonoid.toAddMonoid Real\n        (@AddGroup.toSubNegMonoid Real (@AddCommGroup.toAddGroup Real Real.instAddCommGroup)))))",
+        "completion": "Ordinary checked infer_instance from existing Mathlib standard structures; no research axiom",
+        "role": "Necessary closed source proof support only, not research result"
+      }
+    ],
+    "local_instance_selection": "These exact completed source proofs are standard local instances before only the relevant mathematical namespace block. Every enclosing definition body remains genuinely recursively compared.",
+    "psqc_numeral_explicit": true,
+    "psqc_numeral_prop": "Nat.AtLeastTwo (1+1)",
+    "computational_body_or_type_exemptions": false,
+    "all_original_main_types_Solution_source_modules_pins_axioms_checkers_unchanged": true,
+    "source_helpers_not_guessed_or_unreachable": true
+  },
+  "historical_preparation_status": "source-only exact correspondence; factual verification stage in VERIFICATION.json",
+  "current_package_status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "current_evidence": "VERIFICATION.json; historical source acceptance and current packet checks are distinct.",
+  "background_source_credit_update": {
+    "sources": [
+      "doi:10.1016/0098-1354(92)80028-8",
+      "doi:10.1016/j.compchemeng.2015.01.015"
+    ],
+    "role": "Backgroundonly, originals/bibliographicbasis/1991-2014versionlimitsinSOURCE-MAPPINGandformalization; no compiler/math/proofchange"
+  },
+  "initialization_scope_clarification": "SummaryrecordsallthreeactualsourceAnswerbranches; directinitialminimumneednotstored-eventprovenance; loopcountsonlyloopbranch. Originaltypes/codeunchanged."
+}

@@ -1,0 +1,204 @@
+name = "ch05_initialized_mixed_psc_return"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Chapter02"
+roots = ["Chapter02"]
+
+[[lean_lib]]
+name = "Chapter02Model"
+roots = ["Chapter02Model"]
+
+[[lean_lib]]
+name = "Chapter02ESH"
+roots = ["Chapter02ESH"]
+
+[[lean_lib]]
+name = "Chapter02Epigraph"
+roots = ["Chapter02Epigraph"]
+
+[[lean_lib]]
+name = "Chapter02Restoration"
+roots = ["Chapter02Restoration"]
+
+[[lean_lib]]
+name = "Chapter02KKTCuts"
+roots = ["Chapter02KKTCuts"]
+
+[[lean_lib]]
+name = "Chapter02Slater"
+roots = ["Chapter02Slater"]
+
+[[lean_lib]]
+name = "Chapter02FiniteCone"
+roots = ["Chapter02FiniteCone"]
+
+[[lean_lib]]
+name = "Chapter02PolyhedralNormal"
+roots = ["Chapter02PolyhedralNormal"]
+
+[[lean_lib]]
+name = "Chapter02MultiplierExistence"
+roots = ["Chapter02MultiplierExistence"]
+
+[[lean_lib]]
+name = "Chapter02WeightedRestoration"
+roots = ["Chapter02WeightedRestoration"]
+
+[[lean_lib]]
+name = "Chapter02PSCModel"
+roots = ["Chapter02PSCModel"]
+
+[[lean_lib]]
+name = "Chapter02PSCOrder"
+roots = ["Chapter02PSCOrder"]
+
+[[lean_lib]]
+name = "Chapter02PSCExamples"
+roots = ["Chapter02PSCExamples"]
+
+[[lean_lib]]
+name = "Chapter05"
+roots = ["Chapter05"]
+
+[[lean_lib]]
+name = "Chapter05QuadraticAnalytic"
+roots = ["Chapter05QuadraticAnalytic"]
+
+[[lean_lib]]
+name = "Chapter05QuadraticScale"
+roots = ["Chapter05QuadraticScale"]
+
+[[lean_lib]]
+name = "Chapter05PSQCControlData"
+roots = ["Chapter05PSQCControlData"]
+
+[[lean_lib]]
+name = "Chapter05PSQCAnalytic"
+roots = ["Chapter05PSQCAnalytic"]
+
+[[lean_lib]]
+name = "Chapter05PSQCRows"
+roots = ["Chapter05PSQCRows"]
+
+[[lean_lib]]
+name = "Chapter02PSCEnvelope"
+roots = ["Chapter02PSCEnvelope"]
+
+[[lean_lib]]
+name = "Chapter02PSCAttainment"
+roots = ["Chapter02PSCAttainment"]
+
+[[lean_lib]]
+name = "Chapter05PSQCGeometry"
+roots = ["Chapter05PSQCGeometry"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMaster"
+roots = ["Chapter05PSQCMaster"]
+
+[[lean_lib]]
+name = "Chapter02PSCKKT"
+roots = ["Chapter02PSCKKT"]
+
+[[lean_lib]]
+name = "Chapter02PSCSource"
+roots = ["Chapter02PSCSource"]
+
+[[lean_lib]]
+name = "Chapter05PSQCSource"
+roots = ["Chapter05PSQCSource"]
+
+[[lean_lib]]
+name = "Chapter05QuadraticMaster"
+roots = ["Chapter05QuadraticMaster"]
+
+[[lean_lib]]
+name = "Chapter06"
+roots = ["Chapter06"]
+
+[[lean_lib]]
+name = "Chapter03OAKKTSource"
+roots = ["Chapter03OAKKTSource"]
+
+[[lean_lib]]
+name = "Chapter05QOAModel"
+roots = ["Chapter05QOAModel"]
+
+[[lean_lib]]
+name = "Chapter05QOAAvailability"
+roots = ["Chapter05QOAAvailability"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMixedModel"
+roots = ["Chapter05PSQCMixedModel"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMixedControlData"
+roots = ["Chapter05PSQCMixedControlData"]
+
+[[lean_lib]]
+name = "Chapter05QOAFiber"
+roots = ["Chapter05QOAFiber"]
+
+[[lean_lib]]
+name = "Chapter03OAKKT"
+roots = ["Chapter03OAKKT"]
+
+[[lean_lib]]
+name = "Chapter03OAKKTMaps"
+roots = ["Chapter03OAKKTMaps"]
+
+[[lean_lib]]
+name = "Chapter03OAExecModel"
+roots = ["Chapter03OAExecModel"]
+
+[[lean_lib]]
+name = "Chapter03OAExecHistory"
+roots = ["Chapter03OAExecHistory"]
+
+[[lean_lib]]
+name = "Chapter03OAExecKKT"
+roots = ["Chapter03OAExecKKT"]
+
+[[lean_lib]]
+name = "Chapter03OAExecState"
+roots = ["Chapter03OAExecState"]
+
+[[lean_lib]]
+name = "Chapter05QOAState"
+roots = ["Chapter05QOAState"]
+
+[[lean_lib]]
+name = "Chapter05QOAReturn"
+roots = ["Chapter05QOAReturn"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMixedState"
+roots = ["Chapter05PSQCMixedState"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMixedMaster"
+roots = ["Chapter05PSQCMixedMaster"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMixedReturn"
+roots = ["Chapter05PSQCMixedReturn"]
+
+[[lean_lib]]
+name = "Chapter05PSQCMixedControls"
+roots = ["Chapter05PSQCMixedControls"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

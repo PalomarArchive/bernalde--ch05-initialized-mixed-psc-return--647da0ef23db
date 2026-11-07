@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Chapter02.psc_entry_exists_of_minimum",
+    "Chapter05.PSQC.r_onV",
+    "Chapter05.PSQC.t_onV",
+    "Chapter05.PSQC.Mixed.Exec.Batch.primaryEvent_exists",
+    "Chapter05.PSQC.Mixed.Exec.closed_gap_incumbent",
+    "Chapter05.PSQC.Mixed.Exec.palomar_source_initialized_return",
+    "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_finite_return",
+    "Chapter05.PSQC.Mixed.Exec.palomar_source_selector_integer_bound",
+    "Chapter05.PSQC.Mixed.Exec.palomar_initialization_exists",
+    "Chapter05.PSQC.Mixed.Exec.palomar_reachable_total_chain_bound",
+    "Chapter05.PSQC.Mixed.Exec.palomar_stored_zero_exact",
+    "Chapter05.Quadratic.curvature._proof_2",
+    "Chapter05.Quadratic.curvature._proof_3",
+    "Chapter02.PSCData.fiberRows._proof_1",
+    "Chapter02.PSCData.fiberRows._proof_2",
+    "Chapter02.PSCAnchor.normalW._proof_1",
+    "Chapter02.PSCAnchor.normalW._proof_2",
+    "Chapter05.PSQC.Mixed.pointW._proof_1",
+    "Chapter05.PSQC.Mixed.couplingLinear._proof_1",
+    "Chapter05.Quadratic.curvature._proof_1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
